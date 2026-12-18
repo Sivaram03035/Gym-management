@@ -1,0 +1,26 @@
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.local
+.env.*.local
+
+# Local dev database + backups produced by the mock harness
+.dev-data/
+scripts/_dev-state.json
+scripts/_login.json
+*.log
+
+# Test artefacts
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Apps Script / clasp local auth
+.clasp.json
+.clasprc.json
+
+# OS noise
+.DS_Store
+Thumbs.db

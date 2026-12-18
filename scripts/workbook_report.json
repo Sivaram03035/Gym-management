@@ -1,0 +1,7196 @@
+{
+  "file": "New_Warriors_Gym_Database.xlsx",
+  "sheetnames": [
+    "Dashboard",
+    "Members",
+    "Plans",
+    "Memberships",
+    "Invoices",
+    "Payments",
+    "Expenses",
+    "Reminder Log",
+    "Settings"
+  ],
+  "defined_names": [],
+  "sheets": {
+    "Dashboard": {
+      "state": "visible",
+      "max_row": 21,
+      "max_col": 8,
+      "headers": [
+        "NEW WARRIORS GYM & FITNESS ZONE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 34.0,
+        "B": 24.0
+      },
+      "non_empty_data_rows": 17,
+      "sample_rows": [
+        [
+          "Membership, billing and reminder workbook | Near GH, Main Road, Devathanappatti | 9876543210",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Metric",
+          "Value",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total Members",
+          {
+            "formula": "=COUNTA(Members!A4:A1003)",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Active Members",
+          {
+            "formula": "=COUNTIF(Members!J4:J1003,\"Active\")",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Expired Members",
+          {
+            "formula": "=COUNTIF(Members!J4:J1003,\"Expired\")",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Expiring in 5 Days",
+          {
+            "formula": "=COUNTIFS(Members!I4:I1003,\">=\"&TODAY(),Members!I4:I1003,\"<=\"&TODAY()+5,Members!J4:J1003,\"Active\")",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Total Payments Recorded",
+          {
+            "formula": "=SUM(Payments!D4:D1003)",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Outstanding Invoice Balance",
+          {
+            "formula": "=SUM(Invoices!H4:H1003)",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Recorded Expenses",
+          {
+            "formula": "=SUM(Expenses!D4:D1003)",
+            "cached": null
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "How to use",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "1. Add membership plans and their prices in Plans.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "2. Add each person once in Members. Use a unique Member ID and phone number in international format for WhatsApp.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "3. Add every subscription period in Memberships. Keep old rows as history; do not overwrite renewals.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "4. Record every collection as a separate row in Payments and create/update the related invoice.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "5. Check Members expiry/status and use Reminder Log to track manual or automatic WhatsApp reminders.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "6. Formula columns calculate balance and membership status where provided. Copy formulas down when adding rows.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "7. This workbook is a small-gym starter register, not a secure multi-user database. Store it in a controlled OneDrive/SharePoint folder and keep backups.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "data_validations": [],
+      "formulas": [
+        {
+          "cell": "B5",
+          "formula": "=COUNTA(Members!A4:A1003)",
+          "cached": null
+        },
+        {
+          "cell": "B6",
+          "formula": "=COUNTIF(Members!J4:J1003,\"Active\")",
+          "cached": null
+        },
+        {
+          "cell": "B7",
+          "formula": "=COUNTIF(Members!J4:J1003,\"Expired\")",
+          "cached": null
+        },
+        {
+          "cell": "B8",
+          "formula": "=COUNTIFS(Members!I4:I1003,\">=\"&TODAY(),Members!I4:I1003,\"<=\"&TODAY()+5,Members!J4:J1003,\"Active\")",
+          "cached": null
+        },
+        {
+          "cell": "B9",
+          "formula": "=SUM(Payments!D4:D1003)",
+          "cached": null
+        },
+        {
+          "cell": "B10",
+          "formula": "=SUM(Invoices!H4:H1003)",
+          "cached": null
+        },
+        {
+          "cell": "B11",
+          "formula": "=SUM(Expenses!D4:D1003)",
+          "cached": null
+        }
+      ],
+      "merged_cells": [
+        "A16:F16",
+        "A19:F19",
+        "A2:H2",
+        "A17:F17",
+        "A18:F18",
+        "A1:H1",
+        "A20:F20",
+        "A21:F21",
+        "A15:F15"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Members": {
+      "state": "visible",
+      "max_row": 1003,
+      "max_col": 12,
+      "headers": [
+        "MEMBERS",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 16.0,
+        "B": 24.0,
+        "C": 13.0,
+        "D": 20.0,
+        "E": 30.0,
+        "F": 16.0,
+        "G": 18.0,
+        "H": 17.0,
+        "I": 17.0,
+        "J": 14.0,
+        "K": 20.0,
+        "L": 28.0
+      },
+      "non_empty_data_rows": 59,
+      "sample_rows": [
+        [
+          "One row per person. Keep Member ID unique. Use country code in WhatsApp number, e.g. 9198XXXXXXXX.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Member ID",
+          "Full Name",
+          "Gender",
+          "Phone / WhatsApp",
+          "Address",
+          "Joining Date",
+          "Current Plan",
+          "Membership Start",
+          "Expiry Date",
+          "Status",
+          "Emergency Contact",
+          "Notes"
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A4=\"\",\"\",IF(I4=\"\",\"Not Set\",IF(I4<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A5=\"\",\"\",IF(I5=\"\",\"Not Set\",IF(I5<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A6=\"\",\"\",IF(I6=\"\",\"Not Set\",IF(I6<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A7=\"\",\"\",IF(I7=\"\",\"Not Set\",IF(I7<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A8=\"\",\"\",IF(I8=\"\",\"Not Set\",IF(I8<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A9=\"\",\"\",IF(I9=\"\",\"Not Set\",IF(I9<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A10=\"\",\"\",IF(I10=\"\",\"Not Set\",IF(I10<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A11=\"\",\"\",IF(I11=\"\",\"Not Set\",IF(I11<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A12=\"\",\"\",IF(I12=\"\",\"Not Set\",IF(I12<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A13=\"\",\"\",IF(I13=\"\",\"Not Set\",IF(I13<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A14=\"\",\"\",IF(I14=\"\",\"Not Set\",IF(I14<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A15=\"\",\"\",IF(I15=\"\",\"Not Set\",IF(I15<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A16=\"\",\"\",IF(I16=\"\",\"Not Set\",IF(I16<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A17=\"\",\"\",IF(I17=\"\",\"Not Set\",IF(I17<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A18=\"\",\"\",IF(I18=\"\",\"Not Set\",IF(I18<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A19=\"\",\"\",IF(I19=\"\",\"Not Set\",IF(I19<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A20=\"\",\"\",IF(I20=\"\",\"Not Set\",IF(I20<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A21=\"\",\"\",IF(I21=\"\",\"Not Set\",IF(I21<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A22=\"\",\"\",IF(I22=\"\",\"Not Set\",IF(I22<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A23=\"\",\"\",IF(I23=\"\",\"Not Set\",IF(I23<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A24=\"\",\"\",IF(I24=\"\",\"Not Set\",IF(I24<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A25=\"\",\"\",IF(I25=\"\",\"Not Set\",IF(I25<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A26=\"\",\"\",IF(I26=\"\",\"Not Set\",IF(I26<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A27=\"\",\"\",IF(I27=\"\",\"Not Set\",IF(I27<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A28=\"\",\"\",IF(I28=\"\",\"Not Set\",IF(I28<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A29=\"\",\"\",IF(I29=\"\",\"Not Set\",IF(I29<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A30=\"\",\"\",IF(I30=\"\",\"Not Set\",IF(I30<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A31=\"\",\"\",IF(I31=\"\",\"Not Set\",IF(I31<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A32=\"\",\"\",IF(I32=\"\",\"Not Set\",IF(I32<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A33=\"\",\"\",IF(I33=\"\",\"Not Set\",IF(I33<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A34=\"\",\"\",IF(I34=\"\",\"Not Set\",IF(I34<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A35=\"\",\"\",IF(I35=\"\",\"Not Set\",IF(I35<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A36=\"\",\"\",IF(I36=\"\",\"Not Set\",IF(I36<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A37=\"\",\"\",IF(I37=\"\",\"Not Set\",IF(I37<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A38=\"\",\"\",IF(I38=\"\",\"Not Set\",IF(I38<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A39=\"\",\"\",IF(I39=\"\",\"Not Set\",IF(I39<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A40=\"\",\"\",IF(I40=\"\",\"Not Set\",IF(I40<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A41=\"\",\"\",IF(I41=\"\",\"Not Set\",IF(I41<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A42=\"\",\"\",IF(I42=\"\",\"Not Set\",IF(I42<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A43=\"\",\"\",IF(I43=\"\",\"Not Set\",IF(I43<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A44=\"\",\"\",IF(I44=\"\",\"Not Set\",IF(I44<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A45=\"\",\"\",IF(I45=\"\",\"Not Set\",IF(I45<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A46=\"\",\"\",IF(I46=\"\",\"Not Set\",IF(I46<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A47=\"\",\"\",IF(I47=\"\",\"Not Set\",IF(I47<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A48=\"\",\"\",IF(I48=\"\",\"Not Set\",IF(I48<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A49=\"\",\"\",IF(I49=\"\",\"Not Set\",IF(I49<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A50=\"\",\"\",IF(I50=\"\",\"Not Set\",IF(I50<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A51=\"\",\"\",IF(I51=\"\",\"Not Set\",IF(I51<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A52=\"\",\"\",IF(I52=\"\",\"Not Set\",IF(I52<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A53=\"\",\"\",IF(I53=\"\",\"Not Set\",IF(I53<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A54=\"\",\"\",IF(I54=\"\",\"Not Set\",IF(I54<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A55=\"\",\"\",IF(I55=\"\",\"Not Set\",IF(I55<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A56=\"\",\"\",IF(I56=\"\",\"Not Set\",IF(I56<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A57=\"\",\"\",IF(I57=\"\",\"Not Set\",IF(I57<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A58=\"\",\"\",IF(I58=\"\",\"Not Set\",IF(I58<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A59=\"\",\"\",IF(I59=\"\",\"Not Set\",IF(I59<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A60=\"\",\"\",IF(I60=\"\",\"Not Set\",IF(I60<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null,
+          null
+        ]
+      ],
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Male,Female,Other\"",
+          "formula2": null,
+          "sqref": "C4:C1003",
+          "prompt": null,
+          "error": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "'Plans'!$A$4:$A$50",
+          "formula2": null,
+          "sqref": "G4:G1003",
+          "prompt": null,
+          "error": null
+        }
+      ],
+      "formulas": [
+        {
+          "cell": "J4",
+          "formula": "=IF(A4=\"\",\"\",IF(I4=\"\",\"Not Set\",IF(I4<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J5",
+          "formula": "=IF(A5=\"\",\"\",IF(I5=\"\",\"Not Set\",IF(I5<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J6",
+          "formula": "=IF(A6=\"\",\"\",IF(I6=\"\",\"Not Set\",IF(I6<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J7",
+          "formula": "=IF(A7=\"\",\"\",IF(I7=\"\",\"Not Set\",IF(I7<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J8",
+          "formula": "=IF(A8=\"\",\"\",IF(I8=\"\",\"Not Set\",IF(I8<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J9",
+          "formula": "=IF(A9=\"\",\"\",IF(I9=\"\",\"Not Set\",IF(I9<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J10",
+          "formula": "=IF(A10=\"\",\"\",IF(I10=\"\",\"Not Set\",IF(I10<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J11",
+          "formula": "=IF(A11=\"\",\"\",IF(I11=\"\",\"Not Set\",IF(I11<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J12",
+          "formula": "=IF(A12=\"\",\"\",IF(I12=\"\",\"Not Set\",IF(I12<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J13",
+          "formula": "=IF(A13=\"\",\"\",IF(I13=\"\",\"Not Set\",IF(I13<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J14",
+          "formula": "=IF(A14=\"\",\"\",IF(I14=\"\",\"Not Set\",IF(I14<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J15",
+          "formula": "=IF(A15=\"\",\"\",IF(I15=\"\",\"Not Set\",IF(I15<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J16",
+          "formula": "=IF(A16=\"\",\"\",IF(I16=\"\",\"Not Set\",IF(I16<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J17",
+          "formula": "=IF(A17=\"\",\"\",IF(I17=\"\",\"Not Set\",IF(I17<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J18",
+          "formula": "=IF(A18=\"\",\"\",IF(I18=\"\",\"Not Set\",IF(I18<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J19",
+          "formula": "=IF(A19=\"\",\"\",IF(I19=\"\",\"Not Set\",IF(I19<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J20",
+          "formula": "=IF(A20=\"\",\"\",IF(I20=\"\",\"Not Set\",IF(I20<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J21",
+          "formula": "=IF(A21=\"\",\"\",IF(I21=\"\",\"Not Set\",IF(I21<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J22",
+          "formula": "=IF(A22=\"\",\"\",IF(I22=\"\",\"Not Set\",IF(I22<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J23",
+          "formula": "=IF(A23=\"\",\"\",IF(I23=\"\",\"Not Set\",IF(I23<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J24",
+          "formula": "=IF(A24=\"\",\"\",IF(I24=\"\",\"Not Set\",IF(I24<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J25",
+          "formula": "=IF(A25=\"\",\"\",IF(I25=\"\",\"Not Set\",IF(I25<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J26",
+          "formula": "=IF(A26=\"\",\"\",IF(I26=\"\",\"Not Set\",IF(I26<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J27",
+          "formula": "=IF(A27=\"\",\"\",IF(I27=\"\",\"Not Set\",IF(I27<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J28",
+          "formula": "=IF(A28=\"\",\"\",IF(I28=\"\",\"Not Set\",IF(I28<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J29",
+          "formula": "=IF(A29=\"\",\"\",IF(I29=\"\",\"Not Set\",IF(I29<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J30",
+          "formula": "=IF(A30=\"\",\"\",IF(I30=\"\",\"Not Set\",IF(I30<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J31",
+          "formula": "=IF(A31=\"\",\"\",IF(I31=\"\",\"Not Set\",IF(I31<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J32",
+          "formula": "=IF(A32=\"\",\"\",IF(I32=\"\",\"Not Set\",IF(I32<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J33",
+          "formula": "=IF(A33=\"\",\"\",IF(I33=\"\",\"Not Set\",IF(I33<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J34",
+          "formula": "=IF(A34=\"\",\"\",IF(I34=\"\",\"Not Set\",IF(I34<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J35",
+          "formula": "=IF(A35=\"\",\"\",IF(I35=\"\",\"Not Set\",IF(I35<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J36",
+          "formula": "=IF(A36=\"\",\"\",IF(I36=\"\",\"Not Set\",IF(I36<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J37",
+          "formula": "=IF(A37=\"\",\"\",IF(I37=\"\",\"Not Set\",IF(I37<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J38",
+          "formula": "=IF(A38=\"\",\"\",IF(I38=\"\",\"Not Set\",IF(I38<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J39",
+          "formula": "=IF(A39=\"\",\"\",IF(I39=\"\",\"Not Set\",IF(I39<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J40",
+          "formula": "=IF(A40=\"\",\"\",IF(I40=\"\",\"Not Set\",IF(I40<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J41",
+          "formula": "=IF(A41=\"\",\"\",IF(I41=\"\",\"Not Set\",IF(I41<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J42",
+          "formula": "=IF(A42=\"\",\"\",IF(I42=\"\",\"Not Set\",IF(I42<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J43",
+          "formula": "=IF(A43=\"\",\"\",IF(I43=\"\",\"Not Set\",IF(I43<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J44",
+          "formula": "=IF(A44=\"\",\"\",IF(I44=\"\",\"Not Set\",IF(I44<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J45",
+          "formula": "=IF(A45=\"\",\"\",IF(I45=\"\",\"Not Set\",IF(I45<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J46",
+          "formula": "=IF(A46=\"\",\"\",IF(I46=\"\",\"Not Set\",IF(I46<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J47",
+          "formula": "=IF(A47=\"\",\"\",IF(I47=\"\",\"Not Set\",IF(I47<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J48",
+          "formula": "=IF(A48=\"\",\"\",IF(I48=\"\",\"Not Set\",IF(I48<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J49",
+          "formula": "=IF(A49=\"\",\"\",IF(I49=\"\",\"Not Set\",IF(I49<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J50",
+          "formula": "=IF(A50=\"\",\"\",IF(I50=\"\",\"Not Set\",IF(I50<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J51",
+          "formula": "=IF(A51=\"\",\"\",IF(I51=\"\",\"Not Set\",IF(I51<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J52",
+          "formula": "=IF(A52=\"\",\"\",IF(I52=\"\",\"Not Set\",IF(I52<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J53",
+          "formula": "=IF(A53=\"\",\"\",IF(I53=\"\",\"Not Set\",IF(I53<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J54",
+          "formula": "=IF(A54=\"\",\"\",IF(I54=\"\",\"Not Set\",IF(I54<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J55",
+          "formula": "=IF(A55=\"\",\"\",IF(I55=\"\",\"Not Set\",IF(I55<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J56",
+          "formula": "=IF(A56=\"\",\"\",IF(I56=\"\",\"Not Set\",IF(I56<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J57",
+          "formula": "=IF(A57=\"\",\"\",IF(I57=\"\",\"Not Set\",IF(I57<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J58",
+          "formula": "=IF(A58=\"\",\"\",IF(I58=\"\",\"Not Set\",IF(I58<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J59",
+          "formula": "=IF(A59=\"\",\"\",IF(I59=\"\",\"Not Set\",IF(I59<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J60",
+          "formula": "=IF(A60=\"\",\"\",IF(I60=\"\",\"Not Set\",IF(I60<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J61",
+          "formula": "=IF(A61=\"\",\"\",IF(I61=\"\",\"Not Set\",IF(I61<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J62",
+          "formula": "=IF(A62=\"\",\"\",IF(I62=\"\",\"Not Set\",IF(I62<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J63",
+          "formula": "=IF(A63=\"\",\"\",IF(I63=\"\",\"Not Set\",IF(I63<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J64",
+          "formula": "=IF(A64=\"\",\"\",IF(I64=\"\",\"Not Set\",IF(I64<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J65",
+          "formula": "=IF(A65=\"\",\"\",IF(I65=\"\",\"Not Set\",IF(I65<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J66",
+          "formula": "=IF(A66=\"\",\"\",IF(I66=\"\",\"Not Set\",IF(I66<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J67",
+          "formula": "=IF(A67=\"\",\"\",IF(I67=\"\",\"Not Set\",IF(I67<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J68",
+          "formula": "=IF(A68=\"\",\"\",IF(I68=\"\",\"Not Set\",IF(I68<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J69",
+          "formula": "=IF(A69=\"\",\"\",IF(I69=\"\",\"Not Set\",IF(I69<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J70",
+          "formula": "=IF(A70=\"\",\"\",IF(I70=\"\",\"Not Set\",IF(I70<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J71",
+          "formula": "=IF(A71=\"\",\"\",IF(I71=\"\",\"Not Set\",IF(I71<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J72",
+          "formula": "=IF(A72=\"\",\"\",IF(I72=\"\",\"Not Set\",IF(I72<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J73",
+          "formula": "=IF(A73=\"\",\"\",IF(I73=\"\",\"Not Set\",IF(I73<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J74",
+          "formula": "=IF(A74=\"\",\"\",IF(I74=\"\",\"Not Set\",IF(I74<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J75",
+          "formula": "=IF(A75=\"\",\"\",IF(I75=\"\",\"Not Set\",IF(I75<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J76",
+          "formula": "=IF(A76=\"\",\"\",IF(I76=\"\",\"Not Set\",IF(I76<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J77",
+          "formula": "=IF(A77=\"\",\"\",IF(I77=\"\",\"Not Set\",IF(I77<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J78",
+          "formula": "=IF(A78=\"\",\"\",IF(I78=\"\",\"Not Set\",IF(I78<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J79",
+          "formula": "=IF(A79=\"\",\"\",IF(I79=\"\",\"Not Set\",IF(I79<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J80",
+          "formula": "=IF(A80=\"\",\"\",IF(I80=\"\",\"Not Set\",IF(I80<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J81",
+          "formula": "=IF(A81=\"\",\"\",IF(I81=\"\",\"Not Set\",IF(I81<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J82",
+          "formula": "=IF(A82=\"\",\"\",IF(I82=\"\",\"Not Set\",IF(I82<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J83",
+          "formula": "=IF(A83=\"\",\"\",IF(I83=\"\",\"Not Set\",IF(I83<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J84",
+          "formula": "=IF(A84=\"\",\"\",IF(I84=\"\",\"Not Set\",IF(I84<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J85",
+          "formula": "=IF(A85=\"\",\"\",IF(I85=\"\",\"Not Set\",IF(I85<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J86",
+          "formula": "=IF(A86=\"\",\"\",IF(I86=\"\",\"Not Set\",IF(I86<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J87",
+          "formula": "=IF(A87=\"\",\"\",IF(I87=\"\",\"Not Set\",IF(I87<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J88",
+          "formula": "=IF(A88=\"\",\"\",IF(I88=\"\",\"Not Set\",IF(I88<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J89",
+          "formula": "=IF(A89=\"\",\"\",IF(I89=\"\",\"Not Set\",IF(I89<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J90",
+          "formula": "=IF(A90=\"\",\"\",IF(I90=\"\",\"Not Set\",IF(I90<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J91",
+          "formula": "=IF(A91=\"\",\"\",IF(I91=\"\",\"Not Set\",IF(I91<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J92",
+          "formula": "=IF(A92=\"\",\"\",IF(I92=\"\",\"Not Set\",IF(I92<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J93",
+          "formula": "=IF(A93=\"\",\"\",IF(I93=\"\",\"Not Set\",IF(I93<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J94",
+          "formula": "=IF(A94=\"\",\"\",IF(I94=\"\",\"Not Set\",IF(I94<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J95",
+          "formula": "=IF(A95=\"\",\"\",IF(I95=\"\",\"Not Set\",IF(I95<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J96",
+          "formula": "=IF(A96=\"\",\"\",IF(I96=\"\",\"Not Set\",IF(I96<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J97",
+          "formula": "=IF(A97=\"\",\"\",IF(I97=\"\",\"Not Set\",IF(I97<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J98",
+          "formula": "=IF(A98=\"\",\"\",IF(I98=\"\",\"Not Set\",IF(I98<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J99",
+          "formula": "=IF(A99=\"\",\"\",IF(I99=\"\",\"Not Set\",IF(I99<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J100",
+          "formula": "=IF(A100=\"\",\"\",IF(I100=\"\",\"Not Set\",IF(I100<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J101",
+          "formula": "=IF(A101=\"\",\"\",IF(I101=\"\",\"Not Set\",IF(I101<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J102",
+          "formula": "=IF(A102=\"\",\"\",IF(I102=\"\",\"Not Set\",IF(I102<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J103",
+          "formula": "=IF(A103=\"\",\"\",IF(I103=\"\",\"Not Set\",IF(I103<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J104",
+          "formula": "=IF(A104=\"\",\"\",IF(I104=\"\",\"Not Set\",IF(I104<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J105",
+          "formula": "=IF(A105=\"\",\"\",IF(I105=\"\",\"Not Set\",IF(I105<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J106",
+          "formula": "=IF(A106=\"\",\"\",IF(I106=\"\",\"Not Set\",IF(I106<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J107",
+          "formula": "=IF(A107=\"\",\"\",IF(I107=\"\",\"Not Set\",IF(I107<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J108",
+          "formula": "=IF(A108=\"\",\"\",IF(I108=\"\",\"Not Set\",IF(I108<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J109",
+          "formula": "=IF(A109=\"\",\"\",IF(I109=\"\",\"Not Set\",IF(I109<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J110",
+          "formula": "=IF(A110=\"\",\"\",IF(I110=\"\",\"Not Set\",IF(I110<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J111",
+          "formula": "=IF(A111=\"\",\"\",IF(I111=\"\",\"Not Set\",IF(I111<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J112",
+          "formula": "=IF(A112=\"\",\"\",IF(I112=\"\",\"Not Set\",IF(I112<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J113",
+          "formula": "=IF(A113=\"\",\"\",IF(I113=\"\",\"Not Set\",IF(I113<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J114",
+          "formula": "=IF(A114=\"\",\"\",IF(I114=\"\",\"Not Set\",IF(I114<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J115",
+          "formula": "=IF(A115=\"\",\"\",IF(I115=\"\",\"Not Set\",IF(I115<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J116",
+          "formula": "=IF(A116=\"\",\"\",IF(I116=\"\",\"Not Set\",IF(I116<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J117",
+          "formula": "=IF(A117=\"\",\"\",IF(I117=\"\",\"Not Set\",IF(I117<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J118",
+          "formula": "=IF(A118=\"\",\"\",IF(I118=\"\",\"Not Set\",IF(I118<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J119",
+          "formula": "=IF(A119=\"\",\"\",IF(I119=\"\",\"Not Set\",IF(I119<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J120",
+          "formula": "=IF(A120=\"\",\"\",IF(I120=\"\",\"Not Set\",IF(I120<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J121",
+          "formula": "=IF(A121=\"\",\"\",IF(I121=\"\",\"Not Set\",IF(I121<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J122",
+          "formula": "=IF(A122=\"\",\"\",IF(I122=\"\",\"Not Set\",IF(I122<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J123",
+          "formula": "=IF(A123=\"\",\"\",IF(I123=\"\",\"Not Set\",IF(I123<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J124",
+          "formula": "=IF(A124=\"\",\"\",IF(I124=\"\",\"Not Set\",IF(I124<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J125",
+          "formula": "=IF(A125=\"\",\"\",IF(I125=\"\",\"Not Set\",IF(I125<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J126",
+          "formula": "=IF(A126=\"\",\"\",IF(I126=\"\",\"Not Set\",IF(I126<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J127",
+          "formula": "=IF(A127=\"\",\"\",IF(I127=\"\",\"Not Set\",IF(I127<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J128",
+          "formula": "=IF(A128=\"\",\"\",IF(I128=\"\",\"Not Set\",IF(I128<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J129",
+          "formula": "=IF(A129=\"\",\"\",IF(I129=\"\",\"Not Set\",IF(I129<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J130",
+          "formula": "=IF(A130=\"\",\"\",IF(I130=\"\",\"Not Set\",IF(I130<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J131",
+          "formula": "=IF(A131=\"\",\"\",IF(I131=\"\",\"Not Set\",IF(I131<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J132",
+          "formula": "=IF(A132=\"\",\"\",IF(I132=\"\",\"Not Set\",IF(I132<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J133",
+          "formula": "=IF(A133=\"\",\"\",IF(I133=\"\",\"Not Set\",IF(I133<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J134",
+          "formula": "=IF(A134=\"\",\"\",IF(I134=\"\",\"Not Set\",IF(I134<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J135",
+          "formula": "=IF(A135=\"\",\"\",IF(I135=\"\",\"Not Set\",IF(I135<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J136",
+          "formula": "=IF(A136=\"\",\"\",IF(I136=\"\",\"Not Set\",IF(I136<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J137",
+          "formula": "=IF(A137=\"\",\"\",IF(I137=\"\",\"Not Set\",IF(I137<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J138",
+          "formula": "=IF(A138=\"\",\"\",IF(I138=\"\",\"Not Set\",IF(I138<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J139",
+          "formula": "=IF(A139=\"\",\"\",IF(I139=\"\",\"Not Set\",IF(I139<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J140",
+          "formula": "=IF(A140=\"\",\"\",IF(I140=\"\",\"Not Set\",IF(I140<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J141",
+          "formula": "=IF(A141=\"\",\"\",IF(I141=\"\",\"Not Set\",IF(I141<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J142",
+          "formula": "=IF(A142=\"\",\"\",IF(I142=\"\",\"Not Set\",IF(I142<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J143",
+          "formula": "=IF(A143=\"\",\"\",IF(I143=\"\",\"Not Set\",IF(I143<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J144",
+          "formula": "=IF(A144=\"\",\"\",IF(I144=\"\",\"Not Set\",IF(I144<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J145",
+          "formula": "=IF(A145=\"\",\"\",IF(I145=\"\",\"Not Set\",IF(I145<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J146",
+          "formula": "=IF(A146=\"\",\"\",IF(I146=\"\",\"Not Set\",IF(I146<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J147",
+          "formula": "=IF(A147=\"\",\"\",IF(I147=\"\",\"Not Set\",IF(I147<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J148",
+          "formula": "=IF(A148=\"\",\"\",IF(I148=\"\",\"Not Set\",IF(I148<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J149",
+          "formula": "=IF(A149=\"\",\"\",IF(I149=\"\",\"Not Set\",IF(I149<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J150",
+          "formula": "=IF(A150=\"\",\"\",IF(I150=\"\",\"Not Set\",IF(I150<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J151",
+          "formula": "=IF(A151=\"\",\"\",IF(I151=\"\",\"Not Set\",IF(I151<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J152",
+          "formula": "=IF(A152=\"\",\"\",IF(I152=\"\",\"Not Set\",IF(I152<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J153",
+          "formula": "=IF(A153=\"\",\"\",IF(I153=\"\",\"Not Set\",IF(I153<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J154",
+          "formula": "=IF(A154=\"\",\"\",IF(I154=\"\",\"Not Set\",IF(I154<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J155",
+          "formula": "=IF(A155=\"\",\"\",IF(I155=\"\",\"Not Set\",IF(I155<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J156",
+          "formula": "=IF(A156=\"\",\"\",IF(I156=\"\",\"Not Set\",IF(I156<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J157",
+          "formula": "=IF(A157=\"\",\"\",IF(I157=\"\",\"Not Set\",IF(I157<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J158",
+          "formula": "=IF(A158=\"\",\"\",IF(I158=\"\",\"Not Set\",IF(I158<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J159",
+          "formula": "=IF(A159=\"\",\"\",IF(I159=\"\",\"Not Set\",IF(I159<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J160",
+          "formula": "=IF(A160=\"\",\"\",IF(I160=\"\",\"Not Set\",IF(I160<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J161",
+          "formula": "=IF(A161=\"\",\"\",IF(I161=\"\",\"Not Set\",IF(I161<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J162",
+          "formula": "=IF(A162=\"\",\"\",IF(I162=\"\",\"Not Set\",IF(I162<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J163",
+          "formula": "=IF(A163=\"\",\"\",IF(I163=\"\",\"Not Set\",IF(I163<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J164",
+          "formula": "=IF(A164=\"\",\"\",IF(I164=\"\",\"Not Set\",IF(I164<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J165",
+          "formula": "=IF(A165=\"\",\"\",IF(I165=\"\",\"Not Set\",IF(I165<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J166",
+          "formula": "=IF(A166=\"\",\"\",IF(I166=\"\",\"Not Set\",IF(I166<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J167",
+          "formula": "=IF(A167=\"\",\"\",IF(I167=\"\",\"Not Set\",IF(I167<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J168",
+          "formula": "=IF(A168=\"\",\"\",IF(I168=\"\",\"Not Set\",IF(I168<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J169",
+          "formula": "=IF(A169=\"\",\"\",IF(I169=\"\",\"Not Set\",IF(I169<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J170",
+          "formula": "=IF(A170=\"\",\"\",IF(I170=\"\",\"Not Set\",IF(I170<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J171",
+          "formula": "=IF(A171=\"\",\"\",IF(I171=\"\",\"Not Set\",IF(I171<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J172",
+          "formula": "=IF(A172=\"\",\"\",IF(I172=\"\",\"Not Set\",IF(I172<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J173",
+          "formula": "=IF(A173=\"\",\"\",IF(I173=\"\",\"Not Set\",IF(I173<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J174",
+          "formula": "=IF(A174=\"\",\"\",IF(I174=\"\",\"Not Set\",IF(I174<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J175",
+          "formula": "=IF(A175=\"\",\"\",IF(I175=\"\",\"Not Set\",IF(I175<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J176",
+          "formula": "=IF(A176=\"\",\"\",IF(I176=\"\",\"Not Set\",IF(I176<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J177",
+          "formula": "=IF(A177=\"\",\"\",IF(I177=\"\",\"Not Set\",IF(I177<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J178",
+          "formula": "=IF(A178=\"\",\"\",IF(I178=\"\",\"Not Set\",IF(I178<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J179",
+          "formula": "=IF(A179=\"\",\"\",IF(I179=\"\",\"Not Set\",IF(I179<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J180",
+          "formula": "=IF(A180=\"\",\"\",IF(I180=\"\",\"Not Set\",IF(I180<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J181",
+          "formula": "=IF(A181=\"\",\"\",IF(I181=\"\",\"Not Set\",IF(I181<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J182",
+          "formula": "=IF(A182=\"\",\"\",IF(I182=\"\",\"Not Set\",IF(I182<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J183",
+          "formula": "=IF(A183=\"\",\"\",IF(I183=\"\",\"Not Set\",IF(I183<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J184",
+          "formula": "=IF(A184=\"\",\"\",IF(I184=\"\",\"Not Set\",IF(I184<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J185",
+          "formula": "=IF(A185=\"\",\"\",IF(I185=\"\",\"Not Set\",IF(I185<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J186",
+          "formula": "=IF(A186=\"\",\"\",IF(I186=\"\",\"Not Set\",IF(I186<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J187",
+          "formula": "=IF(A187=\"\",\"\",IF(I187=\"\",\"Not Set\",IF(I187<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J188",
+          "formula": "=IF(A188=\"\",\"\",IF(I188=\"\",\"Not Set\",IF(I188<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J189",
+          "formula": "=IF(A189=\"\",\"\",IF(I189=\"\",\"Not Set\",IF(I189<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J190",
+          "formula": "=IF(A190=\"\",\"\",IF(I190=\"\",\"Not Set\",IF(I190<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J191",
+          "formula": "=IF(A191=\"\",\"\",IF(I191=\"\",\"Not Set\",IF(I191<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J192",
+          "formula": "=IF(A192=\"\",\"\",IF(I192=\"\",\"Not Set\",IF(I192<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J193",
+          "formula": "=IF(A193=\"\",\"\",IF(I193=\"\",\"Not Set\",IF(I193<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J194",
+          "formula": "=IF(A194=\"\",\"\",IF(I194=\"\",\"Not Set\",IF(I194<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J195",
+          "formula": "=IF(A195=\"\",\"\",IF(I195=\"\",\"Not Set\",IF(I195<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J196",
+          "formula": "=IF(A196=\"\",\"\",IF(I196=\"\",\"Not Set\",IF(I196<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J197",
+          "formula": "=IF(A197=\"\",\"\",IF(I197=\"\",\"Not Set\",IF(I197<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J198",
+          "formula": "=IF(A198=\"\",\"\",IF(I198=\"\",\"Not Set\",IF(I198<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J199",
+          "formula": "=IF(A199=\"\",\"\",IF(I199=\"\",\"Not Set\",IF(I199<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J200",
+          "formula": "=IF(A200=\"\",\"\",IF(I200=\"\",\"Not Set\",IF(I200<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J201",
+          "formula": "=IF(A201=\"\",\"\",IF(I201=\"\",\"Not Set\",IF(I201<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J202",
+          "formula": "=IF(A202=\"\",\"\",IF(I202=\"\",\"Not Set\",IF(I202<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "J203",
+          "formula": "=IF(A203=\"\",\"\",IF(I203=\"\",\"Not Set\",IF(I203<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        }
+      ],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Plans": {
+      "state": "visible",
+      "max_row": 8,
+      "max_col": 8,
+      "headers": [
+        "MEMBERSHIP PLANS",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 22.0,
+        "B": 18.0,
+        "C": 18.0,
+        "D": 14.0,
+        "E": 36.0
+      },
+      "non_empty_data_rows": 7,
+      "sample_rows": [
+        [
+          "Replace sample \u20b90 prices with gym-approved prices before using the workbook.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Plan Name",
+          "Duration (Days)",
+          "Price (\u20b9)",
+          "Active?",
+          "Description",
+          null,
+          null,
+          null
+        ],
+        [
+          "Monthly",
+          30,
+          0,
+          "Yes",
+          "Monthly membership",
+          null,
+          null,
+          null
+        ],
+        [
+          "Quarterly",
+          90,
+          0,
+          "Yes",
+          "3-month membership",
+          null,
+          null,
+          null
+        ],
+        [
+          "Half-yearly",
+          180,
+          0,
+          "Yes",
+          "6-month membership",
+          null,
+          null,
+          null
+        ],
+        [
+          "Yearly",
+          365,
+          0,
+          "Yes",
+          "12-month membership",
+          null,
+          null,
+          null
+        ],
+        [
+          "Yearly",
+          365,
+          0,
+          "Yes",
+          "12-month membership",
+          null,
+          null,
+          null
+        ]
+      ],
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Yes,No\"",
+          "formula2": null,
+          "sqref": "D4:D50",
+          "prompt": null,
+          "error": null
+        }
+      ],
+      "formulas": [],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Memberships": {
+      "state": "visible",
+      "max_row": 1003,
+      "max_col": 10,
+      "headers": [
+        "MEMBERSHIP HISTORY",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 18.0,
+        "B": 16.0,
+        "C": 20.0,
+        "D": 16.0,
+        "E": 16.0,
+        "F": 18.0,
+        "G": 16.0,
+        "H": 18.0,
+        "I": 14.0,
+        "J": 28.0
+      },
+      "non_empty_data_rows": 59,
+      "sample_rows": [
+        [
+          "Add a new row for every renewal. Never delete or overwrite old membership periods.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Membership ID",
+          "Member ID",
+          "Plan Name",
+          "Start Date",
+          "End Date",
+          "Plan Price (\u20b9)",
+          "Discount (\u20b9)",
+          "Net Amount (\u20b9)",
+          "Status",
+          "Notes"
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A4=\"\",\"\",F4-G4)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A4=\"\",\"\",IF(E4=\"\",\"Not Set\",IF(E4<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A5=\"\",\"\",F5-G5)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A5=\"\",\"\",IF(E5=\"\",\"Not Set\",IF(E5<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A6=\"\",\"\",F6-G6)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A6=\"\",\"\",IF(E6=\"\",\"Not Set\",IF(E6<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A7=\"\",\"\",F7-G7)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A7=\"\",\"\",IF(E7=\"\",\"Not Set\",IF(E7<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A8=\"\",\"\",F8-G8)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A8=\"\",\"\",IF(E8=\"\",\"Not Set\",IF(E8<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A9=\"\",\"\",F9-G9)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A9=\"\",\"\",IF(E9=\"\",\"Not Set\",IF(E9<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A10=\"\",\"\",F10-G10)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A10=\"\",\"\",IF(E10=\"\",\"Not Set\",IF(E10<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A11=\"\",\"\",F11-G11)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A11=\"\",\"\",IF(E11=\"\",\"Not Set\",IF(E11<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A12=\"\",\"\",F12-G12)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A12=\"\",\"\",IF(E12=\"\",\"Not Set\",IF(E12<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A13=\"\",\"\",F13-G13)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A13=\"\",\"\",IF(E13=\"\",\"Not Set\",IF(E13<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A14=\"\",\"\",F14-G14)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A14=\"\",\"\",IF(E14=\"\",\"Not Set\",IF(E14<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A15=\"\",\"\",F15-G15)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A15=\"\",\"\",IF(E15=\"\",\"Not Set\",IF(E15<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A16=\"\",\"\",F16-G16)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A16=\"\",\"\",IF(E16=\"\",\"Not Set\",IF(E16<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A17=\"\",\"\",F17-G17)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A17=\"\",\"\",IF(E17=\"\",\"Not Set\",IF(E17<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A18=\"\",\"\",F18-G18)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A18=\"\",\"\",IF(E18=\"\",\"Not Set\",IF(E18<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A19=\"\",\"\",F19-G19)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A19=\"\",\"\",IF(E19=\"\",\"Not Set\",IF(E19<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A20=\"\",\"\",F20-G20)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A20=\"\",\"\",IF(E20=\"\",\"Not Set\",IF(E20<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A21=\"\",\"\",F21-G21)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A21=\"\",\"\",IF(E21=\"\",\"Not Set\",IF(E21<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A22=\"\",\"\",F22-G22)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A22=\"\",\"\",IF(E22=\"\",\"Not Set\",IF(E22<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A23=\"\",\"\",F23-G23)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A23=\"\",\"\",IF(E23=\"\",\"Not Set\",IF(E23<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A24=\"\",\"\",F24-G24)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A24=\"\",\"\",IF(E24=\"\",\"Not Set\",IF(E24<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A25=\"\",\"\",F25-G25)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A25=\"\",\"\",IF(E25=\"\",\"Not Set\",IF(E25<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A26=\"\",\"\",F26-G26)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A26=\"\",\"\",IF(E26=\"\",\"Not Set\",IF(E26<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A27=\"\",\"\",F27-G27)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A27=\"\",\"\",IF(E27=\"\",\"Not Set\",IF(E27<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A28=\"\",\"\",F28-G28)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A28=\"\",\"\",IF(E28=\"\",\"Not Set\",IF(E28<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A29=\"\",\"\",F29-G29)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A29=\"\",\"\",IF(E29=\"\",\"Not Set\",IF(E29<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A30=\"\",\"\",F30-G30)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A30=\"\",\"\",IF(E30=\"\",\"Not Set\",IF(E30<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A31=\"\",\"\",F31-G31)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A31=\"\",\"\",IF(E31=\"\",\"Not Set\",IF(E31<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A32=\"\",\"\",F32-G32)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A32=\"\",\"\",IF(E32=\"\",\"Not Set\",IF(E32<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A33=\"\",\"\",F33-G33)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A33=\"\",\"\",IF(E33=\"\",\"Not Set\",IF(E33<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A34=\"\",\"\",F34-G34)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A34=\"\",\"\",IF(E34=\"\",\"Not Set\",IF(E34<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A35=\"\",\"\",F35-G35)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A35=\"\",\"\",IF(E35=\"\",\"Not Set\",IF(E35<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A36=\"\",\"\",F36-G36)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A36=\"\",\"\",IF(E36=\"\",\"Not Set\",IF(E36<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A37=\"\",\"\",F37-G37)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A37=\"\",\"\",IF(E37=\"\",\"Not Set\",IF(E37<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A38=\"\",\"\",F38-G38)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A38=\"\",\"\",IF(E38=\"\",\"Not Set\",IF(E38<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A39=\"\",\"\",F39-G39)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A39=\"\",\"\",IF(E39=\"\",\"Not Set\",IF(E39<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A40=\"\",\"\",F40-G40)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A40=\"\",\"\",IF(E40=\"\",\"Not Set\",IF(E40<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A41=\"\",\"\",F41-G41)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A41=\"\",\"\",IF(E41=\"\",\"Not Set\",IF(E41<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A42=\"\",\"\",F42-G42)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A42=\"\",\"\",IF(E42=\"\",\"Not Set\",IF(E42<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A43=\"\",\"\",F43-G43)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A43=\"\",\"\",IF(E43=\"\",\"Not Set\",IF(E43<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A44=\"\",\"\",F44-G44)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A44=\"\",\"\",IF(E44=\"\",\"Not Set\",IF(E44<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A45=\"\",\"\",F45-G45)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A45=\"\",\"\",IF(E45=\"\",\"Not Set\",IF(E45<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A46=\"\",\"\",F46-G46)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A46=\"\",\"\",IF(E46=\"\",\"Not Set\",IF(E46<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A47=\"\",\"\",F47-G47)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A47=\"\",\"\",IF(E47=\"\",\"Not Set\",IF(E47<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A48=\"\",\"\",F48-G48)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A48=\"\",\"\",IF(E48=\"\",\"Not Set\",IF(E48<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A49=\"\",\"\",F49-G49)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A49=\"\",\"\",IF(E49=\"\",\"Not Set\",IF(E49<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A50=\"\",\"\",F50-G50)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A50=\"\",\"\",IF(E50=\"\",\"Not Set\",IF(E50<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A51=\"\",\"\",F51-G51)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A51=\"\",\"\",IF(E51=\"\",\"Not Set\",IF(E51<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A52=\"\",\"\",F52-G52)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A52=\"\",\"\",IF(E52=\"\",\"Not Set\",IF(E52<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A53=\"\",\"\",F53-G53)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A53=\"\",\"\",IF(E53=\"\",\"Not Set\",IF(E53<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A54=\"\",\"\",F54-G54)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A54=\"\",\"\",IF(E54=\"\",\"Not Set\",IF(E54<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A55=\"\",\"\",F55-G55)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A55=\"\",\"\",IF(E55=\"\",\"Not Set\",IF(E55<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A56=\"\",\"\",F56-G56)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A56=\"\",\"\",IF(E56=\"\",\"Not Set\",IF(E56<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A57=\"\",\"\",F57-G57)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A57=\"\",\"\",IF(E57=\"\",\"Not Set\",IF(E57<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A58=\"\",\"\",F58-G58)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A58=\"\",\"\",IF(E58=\"\",\"Not Set\",IF(E58<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A59=\"\",\"\",F59-G59)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A59=\"\",\"\",IF(E59=\"\",\"Not Set\",IF(E59<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A60=\"\",\"\",F60-G60)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A60=\"\",\"\",IF(E60=\"\",\"Not Set\",IF(E60<TODAY(),\"Expired\",\"Active\")))",
+            "cached": null
+          },
+          null
+        ]
+      ],
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Active,Expired,Cancelled\"",
+          "formula2": null,
+          "sqref": "I4:I1003",
+          "prompt": null,
+          "error": null
+        }
+      ],
+      "formulas": [
+        {
+          "cell": "H4",
+          "formula": "=IF(A4=\"\",\"\",F4-G4)",
+          "cached": null
+        },
+        {
+          "cell": "I4",
+          "formula": "=IF(A4=\"\",\"\",IF(E4=\"\",\"Not Set\",IF(E4<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H5",
+          "formula": "=IF(A5=\"\",\"\",F5-G5)",
+          "cached": null
+        },
+        {
+          "cell": "I5",
+          "formula": "=IF(A5=\"\",\"\",IF(E5=\"\",\"Not Set\",IF(E5<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H6",
+          "formula": "=IF(A6=\"\",\"\",F6-G6)",
+          "cached": null
+        },
+        {
+          "cell": "I6",
+          "formula": "=IF(A6=\"\",\"\",IF(E6=\"\",\"Not Set\",IF(E6<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H7",
+          "formula": "=IF(A7=\"\",\"\",F7-G7)",
+          "cached": null
+        },
+        {
+          "cell": "I7",
+          "formula": "=IF(A7=\"\",\"\",IF(E7=\"\",\"Not Set\",IF(E7<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H8",
+          "formula": "=IF(A8=\"\",\"\",F8-G8)",
+          "cached": null
+        },
+        {
+          "cell": "I8",
+          "formula": "=IF(A8=\"\",\"\",IF(E8=\"\",\"Not Set\",IF(E8<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H9",
+          "formula": "=IF(A9=\"\",\"\",F9-G9)",
+          "cached": null
+        },
+        {
+          "cell": "I9",
+          "formula": "=IF(A9=\"\",\"\",IF(E9=\"\",\"Not Set\",IF(E9<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H10",
+          "formula": "=IF(A10=\"\",\"\",F10-G10)",
+          "cached": null
+        },
+        {
+          "cell": "I10",
+          "formula": "=IF(A10=\"\",\"\",IF(E10=\"\",\"Not Set\",IF(E10<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H11",
+          "formula": "=IF(A11=\"\",\"\",F11-G11)",
+          "cached": null
+        },
+        {
+          "cell": "I11",
+          "formula": "=IF(A11=\"\",\"\",IF(E11=\"\",\"Not Set\",IF(E11<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H12",
+          "formula": "=IF(A12=\"\",\"\",F12-G12)",
+          "cached": null
+        },
+        {
+          "cell": "I12",
+          "formula": "=IF(A12=\"\",\"\",IF(E12=\"\",\"Not Set\",IF(E12<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H13",
+          "formula": "=IF(A13=\"\",\"\",F13-G13)",
+          "cached": null
+        },
+        {
+          "cell": "I13",
+          "formula": "=IF(A13=\"\",\"\",IF(E13=\"\",\"Not Set\",IF(E13<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H14",
+          "formula": "=IF(A14=\"\",\"\",F14-G14)",
+          "cached": null
+        },
+        {
+          "cell": "I14",
+          "formula": "=IF(A14=\"\",\"\",IF(E14=\"\",\"Not Set\",IF(E14<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H15",
+          "formula": "=IF(A15=\"\",\"\",F15-G15)",
+          "cached": null
+        },
+        {
+          "cell": "I15",
+          "formula": "=IF(A15=\"\",\"\",IF(E15=\"\",\"Not Set\",IF(E15<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H16",
+          "formula": "=IF(A16=\"\",\"\",F16-G16)",
+          "cached": null
+        },
+        {
+          "cell": "I16",
+          "formula": "=IF(A16=\"\",\"\",IF(E16=\"\",\"Not Set\",IF(E16<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H17",
+          "formula": "=IF(A17=\"\",\"\",F17-G17)",
+          "cached": null
+        },
+        {
+          "cell": "I17",
+          "formula": "=IF(A17=\"\",\"\",IF(E17=\"\",\"Not Set\",IF(E17<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H18",
+          "formula": "=IF(A18=\"\",\"\",F18-G18)",
+          "cached": null
+        },
+        {
+          "cell": "I18",
+          "formula": "=IF(A18=\"\",\"\",IF(E18=\"\",\"Not Set\",IF(E18<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H19",
+          "formula": "=IF(A19=\"\",\"\",F19-G19)",
+          "cached": null
+        },
+        {
+          "cell": "I19",
+          "formula": "=IF(A19=\"\",\"\",IF(E19=\"\",\"Not Set\",IF(E19<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H20",
+          "formula": "=IF(A20=\"\",\"\",F20-G20)",
+          "cached": null
+        },
+        {
+          "cell": "I20",
+          "formula": "=IF(A20=\"\",\"\",IF(E20=\"\",\"Not Set\",IF(E20<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H21",
+          "formula": "=IF(A21=\"\",\"\",F21-G21)",
+          "cached": null
+        },
+        {
+          "cell": "I21",
+          "formula": "=IF(A21=\"\",\"\",IF(E21=\"\",\"Not Set\",IF(E21<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H22",
+          "formula": "=IF(A22=\"\",\"\",F22-G22)",
+          "cached": null
+        },
+        {
+          "cell": "I22",
+          "formula": "=IF(A22=\"\",\"\",IF(E22=\"\",\"Not Set\",IF(E22<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H23",
+          "formula": "=IF(A23=\"\",\"\",F23-G23)",
+          "cached": null
+        },
+        {
+          "cell": "I23",
+          "formula": "=IF(A23=\"\",\"\",IF(E23=\"\",\"Not Set\",IF(E23<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H24",
+          "formula": "=IF(A24=\"\",\"\",F24-G24)",
+          "cached": null
+        },
+        {
+          "cell": "I24",
+          "formula": "=IF(A24=\"\",\"\",IF(E24=\"\",\"Not Set\",IF(E24<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H25",
+          "formula": "=IF(A25=\"\",\"\",F25-G25)",
+          "cached": null
+        },
+        {
+          "cell": "I25",
+          "formula": "=IF(A25=\"\",\"\",IF(E25=\"\",\"Not Set\",IF(E25<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H26",
+          "formula": "=IF(A26=\"\",\"\",F26-G26)",
+          "cached": null
+        },
+        {
+          "cell": "I26",
+          "formula": "=IF(A26=\"\",\"\",IF(E26=\"\",\"Not Set\",IF(E26<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H27",
+          "formula": "=IF(A27=\"\",\"\",F27-G27)",
+          "cached": null
+        },
+        {
+          "cell": "I27",
+          "formula": "=IF(A27=\"\",\"\",IF(E27=\"\",\"Not Set\",IF(E27<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H28",
+          "formula": "=IF(A28=\"\",\"\",F28-G28)",
+          "cached": null
+        },
+        {
+          "cell": "I28",
+          "formula": "=IF(A28=\"\",\"\",IF(E28=\"\",\"Not Set\",IF(E28<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H29",
+          "formula": "=IF(A29=\"\",\"\",F29-G29)",
+          "cached": null
+        },
+        {
+          "cell": "I29",
+          "formula": "=IF(A29=\"\",\"\",IF(E29=\"\",\"Not Set\",IF(E29<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H30",
+          "formula": "=IF(A30=\"\",\"\",F30-G30)",
+          "cached": null
+        },
+        {
+          "cell": "I30",
+          "formula": "=IF(A30=\"\",\"\",IF(E30=\"\",\"Not Set\",IF(E30<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H31",
+          "formula": "=IF(A31=\"\",\"\",F31-G31)",
+          "cached": null
+        },
+        {
+          "cell": "I31",
+          "formula": "=IF(A31=\"\",\"\",IF(E31=\"\",\"Not Set\",IF(E31<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H32",
+          "formula": "=IF(A32=\"\",\"\",F32-G32)",
+          "cached": null
+        },
+        {
+          "cell": "I32",
+          "formula": "=IF(A32=\"\",\"\",IF(E32=\"\",\"Not Set\",IF(E32<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H33",
+          "formula": "=IF(A33=\"\",\"\",F33-G33)",
+          "cached": null
+        },
+        {
+          "cell": "I33",
+          "formula": "=IF(A33=\"\",\"\",IF(E33=\"\",\"Not Set\",IF(E33<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H34",
+          "formula": "=IF(A34=\"\",\"\",F34-G34)",
+          "cached": null
+        },
+        {
+          "cell": "I34",
+          "formula": "=IF(A34=\"\",\"\",IF(E34=\"\",\"Not Set\",IF(E34<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H35",
+          "formula": "=IF(A35=\"\",\"\",F35-G35)",
+          "cached": null
+        },
+        {
+          "cell": "I35",
+          "formula": "=IF(A35=\"\",\"\",IF(E35=\"\",\"Not Set\",IF(E35<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H36",
+          "formula": "=IF(A36=\"\",\"\",F36-G36)",
+          "cached": null
+        },
+        {
+          "cell": "I36",
+          "formula": "=IF(A36=\"\",\"\",IF(E36=\"\",\"Not Set\",IF(E36<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H37",
+          "formula": "=IF(A37=\"\",\"\",F37-G37)",
+          "cached": null
+        },
+        {
+          "cell": "I37",
+          "formula": "=IF(A37=\"\",\"\",IF(E37=\"\",\"Not Set\",IF(E37<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H38",
+          "formula": "=IF(A38=\"\",\"\",F38-G38)",
+          "cached": null
+        },
+        {
+          "cell": "I38",
+          "formula": "=IF(A38=\"\",\"\",IF(E38=\"\",\"Not Set\",IF(E38<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H39",
+          "formula": "=IF(A39=\"\",\"\",F39-G39)",
+          "cached": null
+        },
+        {
+          "cell": "I39",
+          "formula": "=IF(A39=\"\",\"\",IF(E39=\"\",\"Not Set\",IF(E39<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H40",
+          "formula": "=IF(A40=\"\",\"\",F40-G40)",
+          "cached": null
+        },
+        {
+          "cell": "I40",
+          "formula": "=IF(A40=\"\",\"\",IF(E40=\"\",\"Not Set\",IF(E40<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H41",
+          "formula": "=IF(A41=\"\",\"\",F41-G41)",
+          "cached": null
+        },
+        {
+          "cell": "I41",
+          "formula": "=IF(A41=\"\",\"\",IF(E41=\"\",\"Not Set\",IF(E41<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H42",
+          "formula": "=IF(A42=\"\",\"\",F42-G42)",
+          "cached": null
+        },
+        {
+          "cell": "I42",
+          "formula": "=IF(A42=\"\",\"\",IF(E42=\"\",\"Not Set\",IF(E42<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H43",
+          "formula": "=IF(A43=\"\",\"\",F43-G43)",
+          "cached": null
+        },
+        {
+          "cell": "I43",
+          "formula": "=IF(A43=\"\",\"\",IF(E43=\"\",\"Not Set\",IF(E43<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H44",
+          "formula": "=IF(A44=\"\",\"\",F44-G44)",
+          "cached": null
+        },
+        {
+          "cell": "I44",
+          "formula": "=IF(A44=\"\",\"\",IF(E44=\"\",\"Not Set\",IF(E44<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H45",
+          "formula": "=IF(A45=\"\",\"\",F45-G45)",
+          "cached": null
+        },
+        {
+          "cell": "I45",
+          "formula": "=IF(A45=\"\",\"\",IF(E45=\"\",\"Not Set\",IF(E45<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H46",
+          "formula": "=IF(A46=\"\",\"\",F46-G46)",
+          "cached": null
+        },
+        {
+          "cell": "I46",
+          "formula": "=IF(A46=\"\",\"\",IF(E46=\"\",\"Not Set\",IF(E46<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H47",
+          "formula": "=IF(A47=\"\",\"\",F47-G47)",
+          "cached": null
+        },
+        {
+          "cell": "I47",
+          "formula": "=IF(A47=\"\",\"\",IF(E47=\"\",\"Not Set\",IF(E47<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H48",
+          "formula": "=IF(A48=\"\",\"\",F48-G48)",
+          "cached": null
+        },
+        {
+          "cell": "I48",
+          "formula": "=IF(A48=\"\",\"\",IF(E48=\"\",\"Not Set\",IF(E48<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H49",
+          "formula": "=IF(A49=\"\",\"\",F49-G49)",
+          "cached": null
+        },
+        {
+          "cell": "I49",
+          "formula": "=IF(A49=\"\",\"\",IF(E49=\"\",\"Not Set\",IF(E49<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H50",
+          "formula": "=IF(A50=\"\",\"\",F50-G50)",
+          "cached": null
+        },
+        {
+          "cell": "I50",
+          "formula": "=IF(A50=\"\",\"\",IF(E50=\"\",\"Not Set\",IF(E50<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H51",
+          "formula": "=IF(A51=\"\",\"\",F51-G51)",
+          "cached": null
+        },
+        {
+          "cell": "I51",
+          "formula": "=IF(A51=\"\",\"\",IF(E51=\"\",\"Not Set\",IF(E51<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H52",
+          "formula": "=IF(A52=\"\",\"\",F52-G52)",
+          "cached": null
+        },
+        {
+          "cell": "I52",
+          "formula": "=IF(A52=\"\",\"\",IF(E52=\"\",\"Not Set\",IF(E52<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H53",
+          "formula": "=IF(A53=\"\",\"\",F53-G53)",
+          "cached": null
+        },
+        {
+          "cell": "I53",
+          "formula": "=IF(A53=\"\",\"\",IF(E53=\"\",\"Not Set\",IF(E53<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H54",
+          "formula": "=IF(A54=\"\",\"\",F54-G54)",
+          "cached": null
+        },
+        {
+          "cell": "I54",
+          "formula": "=IF(A54=\"\",\"\",IF(E54=\"\",\"Not Set\",IF(E54<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H55",
+          "formula": "=IF(A55=\"\",\"\",F55-G55)",
+          "cached": null
+        },
+        {
+          "cell": "I55",
+          "formula": "=IF(A55=\"\",\"\",IF(E55=\"\",\"Not Set\",IF(E55<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H56",
+          "formula": "=IF(A56=\"\",\"\",F56-G56)",
+          "cached": null
+        },
+        {
+          "cell": "I56",
+          "formula": "=IF(A56=\"\",\"\",IF(E56=\"\",\"Not Set\",IF(E56<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H57",
+          "formula": "=IF(A57=\"\",\"\",F57-G57)",
+          "cached": null
+        },
+        {
+          "cell": "I57",
+          "formula": "=IF(A57=\"\",\"\",IF(E57=\"\",\"Not Set\",IF(E57<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H58",
+          "formula": "=IF(A58=\"\",\"\",F58-G58)",
+          "cached": null
+        },
+        {
+          "cell": "I58",
+          "formula": "=IF(A58=\"\",\"\",IF(E58=\"\",\"Not Set\",IF(E58<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H59",
+          "formula": "=IF(A59=\"\",\"\",F59-G59)",
+          "cached": null
+        },
+        {
+          "cell": "I59",
+          "formula": "=IF(A59=\"\",\"\",IF(E59=\"\",\"Not Set\",IF(E59<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H60",
+          "formula": "=IF(A60=\"\",\"\",F60-G60)",
+          "cached": null
+        },
+        {
+          "cell": "I60",
+          "formula": "=IF(A60=\"\",\"\",IF(E60=\"\",\"Not Set\",IF(E60<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H61",
+          "formula": "=IF(A61=\"\",\"\",F61-G61)",
+          "cached": null
+        },
+        {
+          "cell": "I61",
+          "formula": "=IF(A61=\"\",\"\",IF(E61=\"\",\"Not Set\",IF(E61<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H62",
+          "formula": "=IF(A62=\"\",\"\",F62-G62)",
+          "cached": null
+        },
+        {
+          "cell": "I62",
+          "formula": "=IF(A62=\"\",\"\",IF(E62=\"\",\"Not Set\",IF(E62<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H63",
+          "formula": "=IF(A63=\"\",\"\",F63-G63)",
+          "cached": null
+        },
+        {
+          "cell": "I63",
+          "formula": "=IF(A63=\"\",\"\",IF(E63=\"\",\"Not Set\",IF(E63<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H64",
+          "formula": "=IF(A64=\"\",\"\",F64-G64)",
+          "cached": null
+        },
+        {
+          "cell": "I64",
+          "formula": "=IF(A64=\"\",\"\",IF(E64=\"\",\"Not Set\",IF(E64<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H65",
+          "formula": "=IF(A65=\"\",\"\",F65-G65)",
+          "cached": null
+        },
+        {
+          "cell": "I65",
+          "formula": "=IF(A65=\"\",\"\",IF(E65=\"\",\"Not Set\",IF(E65<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H66",
+          "formula": "=IF(A66=\"\",\"\",F66-G66)",
+          "cached": null
+        },
+        {
+          "cell": "I66",
+          "formula": "=IF(A66=\"\",\"\",IF(E66=\"\",\"Not Set\",IF(E66<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H67",
+          "formula": "=IF(A67=\"\",\"\",F67-G67)",
+          "cached": null
+        },
+        {
+          "cell": "I67",
+          "formula": "=IF(A67=\"\",\"\",IF(E67=\"\",\"Not Set\",IF(E67<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H68",
+          "formula": "=IF(A68=\"\",\"\",F68-G68)",
+          "cached": null
+        },
+        {
+          "cell": "I68",
+          "formula": "=IF(A68=\"\",\"\",IF(E68=\"\",\"Not Set\",IF(E68<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H69",
+          "formula": "=IF(A69=\"\",\"\",F69-G69)",
+          "cached": null
+        },
+        {
+          "cell": "I69",
+          "formula": "=IF(A69=\"\",\"\",IF(E69=\"\",\"Not Set\",IF(E69<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H70",
+          "formula": "=IF(A70=\"\",\"\",F70-G70)",
+          "cached": null
+        },
+        {
+          "cell": "I70",
+          "formula": "=IF(A70=\"\",\"\",IF(E70=\"\",\"Not Set\",IF(E70<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H71",
+          "formula": "=IF(A71=\"\",\"\",F71-G71)",
+          "cached": null
+        },
+        {
+          "cell": "I71",
+          "formula": "=IF(A71=\"\",\"\",IF(E71=\"\",\"Not Set\",IF(E71<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H72",
+          "formula": "=IF(A72=\"\",\"\",F72-G72)",
+          "cached": null
+        },
+        {
+          "cell": "I72",
+          "formula": "=IF(A72=\"\",\"\",IF(E72=\"\",\"Not Set\",IF(E72<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H73",
+          "formula": "=IF(A73=\"\",\"\",F73-G73)",
+          "cached": null
+        },
+        {
+          "cell": "I73",
+          "formula": "=IF(A73=\"\",\"\",IF(E73=\"\",\"Not Set\",IF(E73<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H74",
+          "formula": "=IF(A74=\"\",\"\",F74-G74)",
+          "cached": null
+        },
+        {
+          "cell": "I74",
+          "formula": "=IF(A74=\"\",\"\",IF(E74=\"\",\"Not Set\",IF(E74<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H75",
+          "formula": "=IF(A75=\"\",\"\",F75-G75)",
+          "cached": null
+        },
+        {
+          "cell": "I75",
+          "formula": "=IF(A75=\"\",\"\",IF(E75=\"\",\"Not Set\",IF(E75<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H76",
+          "formula": "=IF(A76=\"\",\"\",F76-G76)",
+          "cached": null
+        },
+        {
+          "cell": "I76",
+          "formula": "=IF(A76=\"\",\"\",IF(E76=\"\",\"Not Set\",IF(E76<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H77",
+          "formula": "=IF(A77=\"\",\"\",F77-G77)",
+          "cached": null
+        },
+        {
+          "cell": "I77",
+          "formula": "=IF(A77=\"\",\"\",IF(E77=\"\",\"Not Set\",IF(E77<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H78",
+          "formula": "=IF(A78=\"\",\"\",F78-G78)",
+          "cached": null
+        },
+        {
+          "cell": "I78",
+          "formula": "=IF(A78=\"\",\"\",IF(E78=\"\",\"Not Set\",IF(E78<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H79",
+          "formula": "=IF(A79=\"\",\"\",F79-G79)",
+          "cached": null
+        },
+        {
+          "cell": "I79",
+          "formula": "=IF(A79=\"\",\"\",IF(E79=\"\",\"Not Set\",IF(E79<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H80",
+          "formula": "=IF(A80=\"\",\"\",F80-G80)",
+          "cached": null
+        },
+        {
+          "cell": "I80",
+          "formula": "=IF(A80=\"\",\"\",IF(E80=\"\",\"Not Set\",IF(E80<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H81",
+          "formula": "=IF(A81=\"\",\"\",F81-G81)",
+          "cached": null
+        },
+        {
+          "cell": "I81",
+          "formula": "=IF(A81=\"\",\"\",IF(E81=\"\",\"Not Set\",IF(E81<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H82",
+          "formula": "=IF(A82=\"\",\"\",F82-G82)",
+          "cached": null
+        },
+        {
+          "cell": "I82",
+          "formula": "=IF(A82=\"\",\"\",IF(E82=\"\",\"Not Set\",IF(E82<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H83",
+          "formula": "=IF(A83=\"\",\"\",F83-G83)",
+          "cached": null
+        },
+        {
+          "cell": "I83",
+          "formula": "=IF(A83=\"\",\"\",IF(E83=\"\",\"Not Set\",IF(E83<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H84",
+          "formula": "=IF(A84=\"\",\"\",F84-G84)",
+          "cached": null
+        },
+        {
+          "cell": "I84",
+          "formula": "=IF(A84=\"\",\"\",IF(E84=\"\",\"Not Set\",IF(E84<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H85",
+          "formula": "=IF(A85=\"\",\"\",F85-G85)",
+          "cached": null
+        },
+        {
+          "cell": "I85",
+          "formula": "=IF(A85=\"\",\"\",IF(E85=\"\",\"Not Set\",IF(E85<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H86",
+          "formula": "=IF(A86=\"\",\"\",F86-G86)",
+          "cached": null
+        },
+        {
+          "cell": "I86",
+          "formula": "=IF(A86=\"\",\"\",IF(E86=\"\",\"Not Set\",IF(E86<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H87",
+          "formula": "=IF(A87=\"\",\"\",F87-G87)",
+          "cached": null
+        },
+        {
+          "cell": "I87",
+          "formula": "=IF(A87=\"\",\"\",IF(E87=\"\",\"Not Set\",IF(E87<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H88",
+          "formula": "=IF(A88=\"\",\"\",F88-G88)",
+          "cached": null
+        },
+        {
+          "cell": "I88",
+          "formula": "=IF(A88=\"\",\"\",IF(E88=\"\",\"Not Set\",IF(E88<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H89",
+          "formula": "=IF(A89=\"\",\"\",F89-G89)",
+          "cached": null
+        },
+        {
+          "cell": "I89",
+          "formula": "=IF(A89=\"\",\"\",IF(E89=\"\",\"Not Set\",IF(E89<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H90",
+          "formula": "=IF(A90=\"\",\"\",F90-G90)",
+          "cached": null
+        },
+        {
+          "cell": "I90",
+          "formula": "=IF(A90=\"\",\"\",IF(E90=\"\",\"Not Set\",IF(E90<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H91",
+          "formula": "=IF(A91=\"\",\"\",F91-G91)",
+          "cached": null
+        },
+        {
+          "cell": "I91",
+          "formula": "=IF(A91=\"\",\"\",IF(E91=\"\",\"Not Set\",IF(E91<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H92",
+          "formula": "=IF(A92=\"\",\"\",F92-G92)",
+          "cached": null
+        },
+        {
+          "cell": "I92",
+          "formula": "=IF(A92=\"\",\"\",IF(E92=\"\",\"Not Set\",IF(E92<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H93",
+          "formula": "=IF(A93=\"\",\"\",F93-G93)",
+          "cached": null
+        },
+        {
+          "cell": "I93",
+          "formula": "=IF(A93=\"\",\"\",IF(E93=\"\",\"Not Set\",IF(E93<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H94",
+          "formula": "=IF(A94=\"\",\"\",F94-G94)",
+          "cached": null
+        },
+        {
+          "cell": "I94",
+          "formula": "=IF(A94=\"\",\"\",IF(E94=\"\",\"Not Set\",IF(E94<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H95",
+          "formula": "=IF(A95=\"\",\"\",F95-G95)",
+          "cached": null
+        },
+        {
+          "cell": "I95",
+          "formula": "=IF(A95=\"\",\"\",IF(E95=\"\",\"Not Set\",IF(E95<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H96",
+          "formula": "=IF(A96=\"\",\"\",F96-G96)",
+          "cached": null
+        },
+        {
+          "cell": "I96",
+          "formula": "=IF(A96=\"\",\"\",IF(E96=\"\",\"Not Set\",IF(E96<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H97",
+          "formula": "=IF(A97=\"\",\"\",F97-G97)",
+          "cached": null
+        },
+        {
+          "cell": "I97",
+          "formula": "=IF(A97=\"\",\"\",IF(E97=\"\",\"Not Set\",IF(E97<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H98",
+          "formula": "=IF(A98=\"\",\"\",F98-G98)",
+          "cached": null
+        },
+        {
+          "cell": "I98",
+          "formula": "=IF(A98=\"\",\"\",IF(E98=\"\",\"Not Set\",IF(E98<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H99",
+          "formula": "=IF(A99=\"\",\"\",F99-G99)",
+          "cached": null
+        },
+        {
+          "cell": "I99",
+          "formula": "=IF(A99=\"\",\"\",IF(E99=\"\",\"Not Set\",IF(E99<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H100",
+          "formula": "=IF(A100=\"\",\"\",F100-G100)",
+          "cached": null
+        },
+        {
+          "cell": "I100",
+          "formula": "=IF(A100=\"\",\"\",IF(E100=\"\",\"Not Set\",IF(E100<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H101",
+          "formula": "=IF(A101=\"\",\"\",F101-G101)",
+          "cached": null
+        },
+        {
+          "cell": "I101",
+          "formula": "=IF(A101=\"\",\"\",IF(E101=\"\",\"Not Set\",IF(E101<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H102",
+          "formula": "=IF(A102=\"\",\"\",F102-G102)",
+          "cached": null
+        },
+        {
+          "cell": "I102",
+          "formula": "=IF(A102=\"\",\"\",IF(E102=\"\",\"Not Set\",IF(E102<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        },
+        {
+          "cell": "H103",
+          "formula": "=IF(A103=\"\",\"\",F103-G103)",
+          "cached": null
+        },
+        {
+          "cell": "I103",
+          "formula": "=IF(A103=\"\",\"\",IF(E103=\"\",\"Not Set\",IF(E103<TODAY(),\"Expired\",\"Active\")))",
+          "cached": null
+        }
+      ],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Invoices": {
+      "state": "visible",
+      "max_row": 1003,
+      "max_col": 10,
+      "headers": [
+        "INVOICES",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 18.0,
+        "B": 16.0,
+        "C": 16.0,
+        "D": 18.0,
+        "E": 18.0,
+        "F": 16.0,
+        "G": 18.0,
+        "H": 18.0,
+        "I": 18.0,
+        "J": 28.0
+      },
+      "non_empty_data_rows": 59,
+      "sample_rows": [
+        [
+          "One row per bill. Invoice balance is calculated from total and paid amount; reconcile payments regularly.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Invoice No.",
+          "Invoice Date",
+          "Member ID",
+          "Membership ID",
+          "Subtotal (\u20b9)",
+          "Discount (\u20b9)",
+          "Total (\u20b9)",
+          "Balance (\u20b9)",
+          "Payment Status",
+          "Notes"
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A4=\"\",\"\",E4-F4)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A4=\"\",\"\",G4-SUMIF(Payments!B:B,A4,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A4=\"\",\"\",IF(H4<=0,\"Paid\",IF(H4<G4,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A5=\"\",\"\",E5-F5)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A5=\"\",\"\",G5-SUMIF(Payments!B:B,A5,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A5=\"\",\"\",IF(H5<=0,\"Paid\",IF(H5<G5,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A6=\"\",\"\",E6-F6)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A6=\"\",\"\",G6-SUMIF(Payments!B:B,A6,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A6=\"\",\"\",IF(H6<=0,\"Paid\",IF(H6<G6,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A7=\"\",\"\",E7-F7)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A7=\"\",\"\",G7-SUMIF(Payments!B:B,A7,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A7=\"\",\"\",IF(H7<=0,\"Paid\",IF(H7<G7,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A8=\"\",\"\",E8-F8)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A8=\"\",\"\",G8-SUMIF(Payments!B:B,A8,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A8=\"\",\"\",IF(H8<=0,\"Paid\",IF(H8<G8,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A9=\"\",\"\",E9-F9)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A9=\"\",\"\",G9-SUMIF(Payments!B:B,A9,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A9=\"\",\"\",IF(H9<=0,\"Paid\",IF(H9<G9,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A10=\"\",\"\",E10-F10)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A10=\"\",\"\",G10-SUMIF(Payments!B:B,A10,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A10=\"\",\"\",IF(H10<=0,\"Paid\",IF(H10<G10,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A11=\"\",\"\",E11-F11)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A11=\"\",\"\",G11-SUMIF(Payments!B:B,A11,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A11=\"\",\"\",IF(H11<=0,\"Paid\",IF(H11<G11,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A12=\"\",\"\",E12-F12)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A12=\"\",\"\",G12-SUMIF(Payments!B:B,A12,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A12=\"\",\"\",IF(H12<=0,\"Paid\",IF(H12<G12,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A13=\"\",\"\",E13-F13)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A13=\"\",\"\",G13-SUMIF(Payments!B:B,A13,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A13=\"\",\"\",IF(H13<=0,\"Paid\",IF(H13<G13,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A14=\"\",\"\",E14-F14)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A14=\"\",\"\",G14-SUMIF(Payments!B:B,A14,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A14=\"\",\"\",IF(H14<=0,\"Paid\",IF(H14<G14,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A15=\"\",\"\",E15-F15)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A15=\"\",\"\",G15-SUMIF(Payments!B:B,A15,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A15=\"\",\"\",IF(H15<=0,\"Paid\",IF(H15<G15,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A16=\"\",\"\",E16-F16)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A16=\"\",\"\",G16-SUMIF(Payments!B:B,A16,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A16=\"\",\"\",IF(H16<=0,\"Paid\",IF(H16<G16,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A17=\"\",\"\",E17-F17)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A17=\"\",\"\",G17-SUMIF(Payments!B:B,A17,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A17=\"\",\"\",IF(H17<=0,\"Paid\",IF(H17<G17,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A18=\"\",\"\",E18-F18)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A18=\"\",\"\",G18-SUMIF(Payments!B:B,A18,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A18=\"\",\"\",IF(H18<=0,\"Paid\",IF(H18<G18,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A19=\"\",\"\",E19-F19)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A19=\"\",\"\",G19-SUMIF(Payments!B:B,A19,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A19=\"\",\"\",IF(H19<=0,\"Paid\",IF(H19<G19,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A20=\"\",\"\",E20-F20)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A20=\"\",\"\",G20-SUMIF(Payments!B:B,A20,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A20=\"\",\"\",IF(H20<=0,\"Paid\",IF(H20<G20,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A21=\"\",\"\",E21-F21)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A21=\"\",\"\",G21-SUMIF(Payments!B:B,A21,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A21=\"\",\"\",IF(H21<=0,\"Paid\",IF(H21<G21,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A22=\"\",\"\",E22-F22)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A22=\"\",\"\",G22-SUMIF(Payments!B:B,A22,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A22=\"\",\"\",IF(H22<=0,\"Paid\",IF(H22<G22,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A23=\"\",\"\",E23-F23)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A23=\"\",\"\",G23-SUMIF(Payments!B:B,A23,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A23=\"\",\"\",IF(H23<=0,\"Paid\",IF(H23<G23,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A24=\"\",\"\",E24-F24)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A24=\"\",\"\",G24-SUMIF(Payments!B:B,A24,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A24=\"\",\"\",IF(H24<=0,\"Paid\",IF(H24<G24,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A25=\"\",\"\",E25-F25)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A25=\"\",\"\",G25-SUMIF(Payments!B:B,A25,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A25=\"\",\"\",IF(H25<=0,\"Paid\",IF(H25<G25,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A26=\"\",\"\",E26-F26)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A26=\"\",\"\",G26-SUMIF(Payments!B:B,A26,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A26=\"\",\"\",IF(H26<=0,\"Paid\",IF(H26<G26,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A27=\"\",\"\",E27-F27)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A27=\"\",\"\",G27-SUMIF(Payments!B:B,A27,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A27=\"\",\"\",IF(H27<=0,\"Paid\",IF(H27<G27,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A28=\"\",\"\",E28-F28)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A28=\"\",\"\",G28-SUMIF(Payments!B:B,A28,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A28=\"\",\"\",IF(H28<=0,\"Paid\",IF(H28<G28,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A29=\"\",\"\",E29-F29)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A29=\"\",\"\",G29-SUMIF(Payments!B:B,A29,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A29=\"\",\"\",IF(H29<=0,\"Paid\",IF(H29<G29,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A30=\"\",\"\",E30-F30)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A30=\"\",\"\",G30-SUMIF(Payments!B:B,A30,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A30=\"\",\"\",IF(H30<=0,\"Paid\",IF(H30<G30,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A31=\"\",\"\",E31-F31)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A31=\"\",\"\",G31-SUMIF(Payments!B:B,A31,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A31=\"\",\"\",IF(H31<=0,\"Paid\",IF(H31<G31,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A32=\"\",\"\",E32-F32)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A32=\"\",\"\",G32-SUMIF(Payments!B:B,A32,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A32=\"\",\"\",IF(H32<=0,\"Paid\",IF(H32<G32,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A33=\"\",\"\",E33-F33)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A33=\"\",\"\",G33-SUMIF(Payments!B:B,A33,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A33=\"\",\"\",IF(H33<=0,\"Paid\",IF(H33<G33,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A34=\"\",\"\",E34-F34)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A34=\"\",\"\",G34-SUMIF(Payments!B:B,A34,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A34=\"\",\"\",IF(H34<=0,\"Paid\",IF(H34<G34,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A35=\"\",\"\",E35-F35)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A35=\"\",\"\",G35-SUMIF(Payments!B:B,A35,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A35=\"\",\"\",IF(H35<=0,\"Paid\",IF(H35<G35,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A36=\"\",\"\",E36-F36)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A36=\"\",\"\",G36-SUMIF(Payments!B:B,A36,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A36=\"\",\"\",IF(H36<=0,\"Paid\",IF(H36<G36,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A37=\"\",\"\",E37-F37)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A37=\"\",\"\",G37-SUMIF(Payments!B:B,A37,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A37=\"\",\"\",IF(H37<=0,\"Paid\",IF(H37<G37,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A38=\"\",\"\",E38-F38)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A38=\"\",\"\",G38-SUMIF(Payments!B:B,A38,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A38=\"\",\"\",IF(H38<=0,\"Paid\",IF(H38<G38,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A39=\"\",\"\",E39-F39)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A39=\"\",\"\",G39-SUMIF(Payments!B:B,A39,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A39=\"\",\"\",IF(H39<=0,\"Paid\",IF(H39<G39,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A40=\"\",\"\",E40-F40)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A40=\"\",\"\",G40-SUMIF(Payments!B:B,A40,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A40=\"\",\"\",IF(H40<=0,\"Paid\",IF(H40<G40,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A41=\"\",\"\",E41-F41)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A41=\"\",\"\",G41-SUMIF(Payments!B:B,A41,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A41=\"\",\"\",IF(H41<=0,\"Paid\",IF(H41<G41,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A42=\"\",\"\",E42-F42)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A42=\"\",\"\",G42-SUMIF(Payments!B:B,A42,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A42=\"\",\"\",IF(H42<=0,\"Paid\",IF(H42<G42,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A43=\"\",\"\",E43-F43)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A43=\"\",\"\",G43-SUMIF(Payments!B:B,A43,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A43=\"\",\"\",IF(H43<=0,\"Paid\",IF(H43<G43,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A44=\"\",\"\",E44-F44)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A44=\"\",\"\",G44-SUMIF(Payments!B:B,A44,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A44=\"\",\"\",IF(H44<=0,\"Paid\",IF(H44<G44,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A45=\"\",\"\",E45-F45)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A45=\"\",\"\",G45-SUMIF(Payments!B:B,A45,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A45=\"\",\"\",IF(H45<=0,\"Paid\",IF(H45<G45,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A46=\"\",\"\",E46-F46)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A46=\"\",\"\",G46-SUMIF(Payments!B:B,A46,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A46=\"\",\"\",IF(H46<=0,\"Paid\",IF(H46<G46,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A47=\"\",\"\",E47-F47)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A47=\"\",\"\",G47-SUMIF(Payments!B:B,A47,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A47=\"\",\"\",IF(H47<=0,\"Paid\",IF(H47<G47,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A48=\"\",\"\",E48-F48)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A48=\"\",\"\",G48-SUMIF(Payments!B:B,A48,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A48=\"\",\"\",IF(H48<=0,\"Paid\",IF(H48<G48,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A49=\"\",\"\",E49-F49)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A49=\"\",\"\",G49-SUMIF(Payments!B:B,A49,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A49=\"\",\"\",IF(H49<=0,\"Paid\",IF(H49<G49,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A50=\"\",\"\",E50-F50)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A50=\"\",\"\",G50-SUMIF(Payments!B:B,A50,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A50=\"\",\"\",IF(H50<=0,\"Paid\",IF(H50<G50,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A51=\"\",\"\",E51-F51)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A51=\"\",\"\",G51-SUMIF(Payments!B:B,A51,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A51=\"\",\"\",IF(H51<=0,\"Paid\",IF(H51<G51,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A52=\"\",\"\",E52-F52)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A52=\"\",\"\",G52-SUMIF(Payments!B:B,A52,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A52=\"\",\"\",IF(H52<=0,\"Paid\",IF(H52<G52,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A53=\"\",\"\",E53-F53)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A53=\"\",\"\",G53-SUMIF(Payments!B:B,A53,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A53=\"\",\"\",IF(H53<=0,\"Paid\",IF(H53<G53,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A54=\"\",\"\",E54-F54)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A54=\"\",\"\",G54-SUMIF(Payments!B:B,A54,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A54=\"\",\"\",IF(H54<=0,\"Paid\",IF(H54<G54,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A55=\"\",\"\",E55-F55)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A55=\"\",\"\",G55-SUMIF(Payments!B:B,A55,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A55=\"\",\"\",IF(H55<=0,\"Paid\",IF(H55<G55,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A56=\"\",\"\",E56-F56)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A56=\"\",\"\",G56-SUMIF(Payments!B:B,A56,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A56=\"\",\"\",IF(H56<=0,\"Paid\",IF(H56<G56,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A57=\"\",\"\",E57-F57)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A57=\"\",\"\",G57-SUMIF(Payments!B:B,A57,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A57=\"\",\"\",IF(H57<=0,\"Paid\",IF(H57<G57,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A58=\"\",\"\",E58-F58)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A58=\"\",\"\",G58-SUMIF(Payments!B:B,A58,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A58=\"\",\"\",IF(H58<=0,\"Paid\",IF(H58<G58,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A59=\"\",\"\",E59-F59)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A59=\"\",\"\",G59-SUMIF(Payments!B:B,A59,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A59=\"\",\"\",IF(H59<=0,\"Paid\",IF(H59<G59,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "formula": "=IF(A60=\"\",\"\",E60-F60)",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A60=\"\",\"\",G60-SUMIF(Payments!B:B,A60,Payments!D:D))",
+            "cached": null
+          },
+          {
+            "formula": "=IF(A60=\"\",\"\",IF(H60<=0,\"Paid\",IF(H60<G60,\"Partial\",\"Unpaid\")))",
+            "cached": null
+          },
+          null
+        ]
+      ],
+      "data_validations": [],
+      "formulas": [
+        {
+          "cell": "G4",
+          "formula": "=IF(A4=\"\",\"\",E4-F4)",
+          "cached": null
+        },
+        {
+          "cell": "H4",
+          "formula": "=IF(A4=\"\",\"\",G4-SUMIF(Payments!B:B,A4,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I4",
+          "formula": "=IF(A4=\"\",\"\",IF(H4<=0,\"Paid\",IF(H4<G4,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G5",
+          "formula": "=IF(A5=\"\",\"\",E5-F5)",
+          "cached": null
+        },
+        {
+          "cell": "H5",
+          "formula": "=IF(A5=\"\",\"\",G5-SUMIF(Payments!B:B,A5,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I5",
+          "formula": "=IF(A5=\"\",\"\",IF(H5<=0,\"Paid\",IF(H5<G5,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G6",
+          "formula": "=IF(A6=\"\",\"\",E6-F6)",
+          "cached": null
+        },
+        {
+          "cell": "H6",
+          "formula": "=IF(A6=\"\",\"\",G6-SUMIF(Payments!B:B,A6,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I6",
+          "formula": "=IF(A6=\"\",\"\",IF(H6<=0,\"Paid\",IF(H6<G6,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G7",
+          "formula": "=IF(A7=\"\",\"\",E7-F7)",
+          "cached": null
+        },
+        {
+          "cell": "H7",
+          "formula": "=IF(A7=\"\",\"\",G7-SUMIF(Payments!B:B,A7,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I7",
+          "formula": "=IF(A7=\"\",\"\",IF(H7<=0,\"Paid\",IF(H7<G7,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G8",
+          "formula": "=IF(A8=\"\",\"\",E8-F8)",
+          "cached": null
+        },
+        {
+          "cell": "H8",
+          "formula": "=IF(A8=\"\",\"\",G8-SUMIF(Payments!B:B,A8,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I8",
+          "formula": "=IF(A8=\"\",\"\",IF(H8<=0,\"Paid\",IF(H8<G8,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G9",
+          "formula": "=IF(A9=\"\",\"\",E9-F9)",
+          "cached": null
+        },
+        {
+          "cell": "H9",
+          "formula": "=IF(A9=\"\",\"\",G9-SUMIF(Payments!B:B,A9,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I9",
+          "formula": "=IF(A9=\"\",\"\",IF(H9<=0,\"Paid\",IF(H9<G9,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G10",
+          "formula": "=IF(A10=\"\",\"\",E10-F10)",
+          "cached": null
+        },
+        {
+          "cell": "H10",
+          "formula": "=IF(A10=\"\",\"\",G10-SUMIF(Payments!B:B,A10,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I10",
+          "formula": "=IF(A10=\"\",\"\",IF(H10<=0,\"Paid\",IF(H10<G10,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G11",
+          "formula": "=IF(A11=\"\",\"\",E11-F11)",
+          "cached": null
+        },
+        {
+          "cell": "H11",
+          "formula": "=IF(A11=\"\",\"\",G11-SUMIF(Payments!B:B,A11,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I11",
+          "formula": "=IF(A11=\"\",\"\",IF(H11<=0,\"Paid\",IF(H11<G11,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G12",
+          "formula": "=IF(A12=\"\",\"\",E12-F12)",
+          "cached": null
+        },
+        {
+          "cell": "H12",
+          "formula": "=IF(A12=\"\",\"\",G12-SUMIF(Payments!B:B,A12,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I12",
+          "formula": "=IF(A12=\"\",\"\",IF(H12<=0,\"Paid\",IF(H12<G12,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G13",
+          "formula": "=IF(A13=\"\",\"\",E13-F13)",
+          "cached": null
+        },
+        {
+          "cell": "H13",
+          "formula": "=IF(A13=\"\",\"\",G13-SUMIF(Payments!B:B,A13,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I13",
+          "formula": "=IF(A13=\"\",\"\",IF(H13<=0,\"Paid\",IF(H13<G13,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G14",
+          "formula": "=IF(A14=\"\",\"\",E14-F14)",
+          "cached": null
+        },
+        {
+          "cell": "H14",
+          "formula": "=IF(A14=\"\",\"\",G14-SUMIF(Payments!B:B,A14,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I14",
+          "formula": "=IF(A14=\"\",\"\",IF(H14<=0,\"Paid\",IF(H14<G14,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G15",
+          "formula": "=IF(A15=\"\",\"\",E15-F15)",
+          "cached": null
+        },
+        {
+          "cell": "H15",
+          "formula": "=IF(A15=\"\",\"\",G15-SUMIF(Payments!B:B,A15,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I15",
+          "formula": "=IF(A15=\"\",\"\",IF(H15<=0,\"Paid\",IF(H15<G15,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G16",
+          "formula": "=IF(A16=\"\",\"\",E16-F16)",
+          "cached": null
+        },
+        {
+          "cell": "H16",
+          "formula": "=IF(A16=\"\",\"\",G16-SUMIF(Payments!B:B,A16,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I16",
+          "formula": "=IF(A16=\"\",\"\",IF(H16<=0,\"Paid\",IF(H16<G16,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G17",
+          "formula": "=IF(A17=\"\",\"\",E17-F17)",
+          "cached": null
+        },
+        {
+          "cell": "H17",
+          "formula": "=IF(A17=\"\",\"\",G17-SUMIF(Payments!B:B,A17,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I17",
+          "formula": "=IF(A17=\"\",\"\",IF(H17<=0,\"Paid\",IF(H17<G17,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G18",
+          "formula": "=IF(A18=\"\",\"\",E18-F18)",
+          "cached": null
+        },
+        {
+          "cell": "H18",
+          "formula": "=IF(A18=\"\",\"\",G18-SUMIF(Payments!B:B,A18,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I18",
+          "formula": "=IF(A18=\"\",\"\",IF(H18<=0,\"Paid\",IF(H18<G18,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G19",
+          "formula": "=IF(A19=\"\",\"\",E19-F19)",
+          "cached": null
+        },
+        {
+          "cell": "H19",
+          "formula": "=IF(A19=\"\",\"\",G19-SUMIF(Payments!B:B,A19,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I19",
+          "formula": "=IF(A19=\"\",\"\",IF(H19<=0,\"Paid\",IF(H19<G19,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G20",
+          "formula": "=IF(A20=\"\",\"\",E20-F20)",
+          "cached": null
+        },
+        {
+          "cell": "H20",
+          "formula": "=IF(A20=\"\",\"\",G20-SUMIF(Payments!B:B,A20,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I20",
+          "formula": "=IF(A20=\"\",\"\",IF(H20<=0,\"Paid\",IF(H20<G20,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G21",
+          "formula": "=IF(A21=\"\",\"\",E21-F21)",
+          "cached": null
+        },
+        {
+          "cell": "H21",
+          "formula": "=IF(A21=\"\",\"\",G21-SUMIF(Payments!B:B,A21,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I21",
+          "formula": "=IF(A21=\"\",\"\",IF(H21<=0,\"Paid\",IF(H21<G21,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G22",
+          "formula": "=IF(A22=\"\",\"\",E22-F22)",
+          "cached": null
+        },
+        {
+          "cell": "H22",
+          "formula": "=IF(A22=\"\",\"\",G22-SUMIF(Payments!B:B,A22,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I22",
+          "formula": "=IF(A22=\"\",\"\",IF(H22<=0,\"Paid\",IF(H22<G22,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G23",
+          "formula": "=IF(A23=\"\",\"\",E23-F23)",
+          "cached": null
+        },
+        {
+          "cell": "H23",
+          "formula": "=IF(A23=\"\",\"\",G23-SUMIF(Payments!B:B,A23,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I23",
+          "formula": "=IF(A23=\"\",\"\",IF(H23<=0,\"Paid\",IF(H23<G23,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G24",
+          "formula": "=IF(A24=\"\",\"\",E24-F24)",
+          "cached": null
+        },
+        {
+          "cell": "H24",
+          "formula": "=IF(A24=\"\",\"\",G24-SUMIF(Payments!B:B,A24,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I24",
+          "formula": "=IF(A24=\"\",\"\",IF(H24<=0,\"Paid\",IF(H24<G24,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G25",
+          "formula": "=IF(A25=\"\",\"\",E25-F25)",
+          "cached": null
+        },
+        {
+          "cell": "H25",
+          "formula": "=IF(A25=\"\",\"\",G25-SUMIF(Payments!B:B,A25,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I25",
+          "formula": "=IF(A25=\"\",\"\",IF(H25<=0,\"Paid\",IF(H25<G25,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G26",
+          "formula": "=IF(A26=\"\",\"\",E26-F26)",
+          "cached": null
+        },
+        {
+          "cell": "H26",
+          "formula": "=IF(A26=\"\",\"\",G26-SUMIF(Payments!B:B,A26,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I26",
+          "formula": "=IF(A26=\"\",\"\",IF(H26<=0,\"Paid\",IF(H26<G26,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G27",
+          "formula": "=IF(A27=\"\",\"\",E27-F27)",
+          "cached": null
+        },
+        {
+          "cell": "H27",
+          "formula": "=IF(A27=\"\",\"\",G27-SUMIF(Payments!B:B,A27,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I27",
+          "formula": "=IF(A27=\"\",\"\",IF(H27<=0,\"Paid\",IF(H27<G27,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G28",
+          "formula": "=IF(A28=\"\",\"\",E28-F28)",
+          "cached": null
+        },
+        {
+          "cell": "H28",
+          "formula": "=IF(A28=\"\",\"\",G28-SUMIF(Payments!B:B,A28,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I28",
+          "formula": "=IF(A28=\"\",\"\",IF(H28<=0,\"Paid\",IF(H28<G28,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G29",
+          "formula": "=IF(A29=\"\",\"\",E29-F29)",
+          "cached": null
+        },
+        {
+          "cell": "H29",
+          "formula": "=IF(A29=\"\",\"\",G29-SUMIF(Payments!B:B,A29,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I29",
+          "formula": "=IF(A29=\"\",\"\",IF(H29<=0,\"Paid\",IF(H29<G29,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G30",
+          "formula": "=IF(A30=\"\",\"\",E30-F30)",
+          "cached": null
+        },
+        {
+          "cell": "H30",
+          "formula": "=IF(A30=\"\",\"\",G30-SUMIF(Payments!B:B,A30,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I30",
+          "formula": "=IF(A30=\"\",\"\",IF(H30<=0,\"Paid\",IF(H30<G30,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G31",
+          "formula": "=IF(A31=\"\",\"\",E31-F31)",
+          "cached": null
+        },
+        {
+          "cell": "H31",
+          "formula": "=IF(A31=\"\",\"\",G31-SUMIF(Payments!B:B,A31,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I31",
+          "formula": "=IF(A31=\"\",\"\",IF(H31<=0,\"Paid\",IF(H31<G31,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G32",
+          "formula": "=IF(A32=\"\",\"\",E32-F32)",
+          "cached": null
+        },
+        {
+          "cell": "H32",
+          "formula": "=IF(A32=\"\",\"\",G32-SUMIF(Payments!B:B,A32,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I32",
+          "formula": "=IF(A32=\"\",\"\",IF(H32<=0,\"Paid\",IF(H32<G32,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G33",
+          "formula": "=IF(A33=\"\",\"\",E33-F33)",
+          "cached": null
+        },
+        {
+          "cell": "H33",
+          "formula": "=IF(A33=\"\",\"\",G33-SUMIF(Payments!B:B,A33,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I33",
+          "formula": "=IF(A33=\"\",\"\",IF(H33<=0,\"Paid\",IF(H33<G33,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G34",
+          "formula": "=IF(A34=\"\",\"\",E34-F34)",
+          "cached": null
+        },
+        {
+          "cell": "H34",
+          "formula": "=IF(A34=\"\",\"\",G34-SUMIF(Payments!B:B,A34,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I34",
+          "formula": "=IF(A34=\"\",\"\",IF(H34<=0,\"Paid\",IF(H34<G34,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G35",
+          "formula": "=IF(A35=\"\",\"\",E35-F35)",
+          "cached": null
+        },
+        {
+          "cell": "H35",
+          "formula": "=IF(A35=\"\",\"\",G35-SUMIF(Payments!B:B,A35,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I35",
+          "formula": "=IF(A35=\"\",\"\",IF(H35<=0,\"Paid\",IF(H35<G35,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G36",
+          "formula": "=IF(A36=\"\",\"\",E36-F36)",
+          "cached": null
+        },
+        {
+          "cell": "H36",
+          "formula": "=IF(A36=\"\",\"\",G36-SUMIF(Payments!B:B,A36,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I36",
+          "formula": "=IF(A36=\"\",\"\",IF(H36<=0,\"Paid\",IF(H36<G36,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G37",
+          "formula": "=IF(A37=\"\",\"\",E37-F37)",
+          "cached": null
+        },
+        {
+          "cell": "H37",
+          "formula": "=IF(A37=\"\",\"\",G37-SUMIF(Payments!B:B,A37,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I37",
+          "formula": "=IF(A37=\"\",\"\",IF(H37<=0,\"Paid\",IF(H37<G37,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G38",
+          "formula": "=IF(A38=\"\",\"\",E38-F38)",
+          "cached": null
+        },
+        {
+          "cell": "H38",
+          "formula": "=IF(A38=\"\",\"\",G38-SUMIF(Payments!B:B,A38,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I38",
+          "formula": "=IF(A38=\"\",\"\",IF(H38<=0,\"Paid\",IF(H38<G38,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G39",
+          "formula": "=IF(A39=\"\",\"\",E39-F39)",
+          "cached": null
+        },
+        {
+          "cell": "H39",
+          "formula": "=IF(A39=\"\",\"\",G39-SUMIF(Payments!B:B,A39,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I39",
+          "formula": "=IF(A39=\"\",\"\",IF(H39<=0,\"Paid\",IF(H39<G39,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G40",
+          "formula": "=IF(A40=\"\",\"\",E40-F40)",
+          "cached": null
+        },
+        {
+          "cell": "H40",
+          "formula": "=IF(A40=\"\",\"\",G40-SUMIF(Payments!B:B,A40,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I40",
+          "formula": "=IF(A40=\"\",\"\",IF(H40<=0,\"Paid\",IF(H40<G40,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G41",
+          "formula": "=IF(A41=\"\",\"\",E41-F41)",
+          "cached": null
+        },
+        {
+          "cell": "H41",
+          "formula": "=IF(A41=\"\",\"\",G41-SUMIF(Payments!B:B,A41,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I41",
+          "formula": "=IF(A41=\"\",\"\",IF(H41<=0,\"Paid\",IF(H41<G41,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G42",
+          "formula": "=IF(A42=\"\",\"\",E42-F42)",
+          "cached": null
+        },
+        {
+          "cell": "H42",
+          "formula": "=IF(A42=\"\",\"\",G42-SUMIF(Payments!B:B,A42,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I42",
+          "formula": "=IF(A42=\"\",\"\",IF(H42<=0,\"Paid\",IF(H42<G42,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G43",
+          "formula": "=IF(A43=\"\",\"\",E43-F43)",
+          "cached": null
+        },
+        {
+          "cell": "H43",
+          "formula": "=IF(A43=\"\",\"\",G43-SUMIF(Payments!B:B,A43,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I43",
+          "formula": "=IF(A43=\"\",\"\",IF(H43<=0,\"Paid\",IF(H43<G43,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G44",
+          "formula": "=IF(A44=\"\",\"\",E44-F44)",
+          "cached": null
+        },
+        {
+          "cell": "H44",
+          "formula": "=IF(A44=\"\",\"\",G44-SUMIF(Payments!B:B,A44,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I44",
+          "formula": "=IF(A44=\"\",\"\",IF(H44<=0,\"Paid\",IF(H44<G44,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G45",
+          "formula": "=IF(A45=\"\",\"\",E45-F45)",
+          "cached": null
+        },
+        {
+          "cell": "H45",
+          "formula": "=IF(A45=\"\",\"\",G45-SUMIF(Payments!B:B,A45,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I45",
+          "formula": "=IF(A45=\"\",\"\",IF(H45<=0,\"Paid\",IF(H45<G45,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G46",
+          "formula": "=IF(A46=\"\",\"\",E46-F46)",
+          "cached": null
+        },
+        {
+          "cell": "H46",
+          "formula": "=IF(A46=\"\",\"\",G46-SUMIF(Payments!B:B,A46,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I46",
+          "formula": "=IF(A46=\"\",\"\",IF(H46<=0,\"Paid\",IF(H46<G46,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G47",
+          "formula": "=IF(A47=\"\",\"\",E47-F47)",
+          "cached": null
+        },
+        {
+          "cell": "H47",
+          "formula": "=IF(A47=\"\",\"\",G47-SUMIF(Payments!B:B,A47,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I47",
+          "formula": "=IF(A47=\"\",\"\",IF(H47<=0,\"Paid\",IF(H47<G47,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G48",
+          "formula": "=IF(A48=\"\",\"\",E48-F48)",
+          "cached": null
+        },
+        {
+          "cell": "H48",
+          "formula": "=IF(A48=\"\",\"\",G48-SUMIF(Payments!B:B,A48,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I48",
+          "formula": "=IF(A48=\"\",\"\",IF(H48<=0,\"Paid\",IF(H48<G48,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G49",
+          "formula": "=IF(A49=\"\",\"\",E49-F49)",
+          "cached": null
+        },
+        {
+          "cell": "H49",
+          "formula": "=IF(A49=\"\",\"\",G49-SUMIF(Payments!B:B,A49,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I49",
+          "formula": "=IF(A49=\"\",\"\",IF(H49<=0,\"Paid\",IF(H49<G49,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G50",
+          "formula": "=IF(A50=\"\",\"\",E50-F50)",
+          "cached": null
+        },
+        {
+          "cell": "H50",
+          "formula": "=IF(A50=\"\",\"\",G50-SUMIF(Payments!B:B,A50,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I50",
+          "formula": "=IF(A50=\"\",\"\",IF(H50<=0,\"Paid\",IF(H50<G50,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G51",
+          "formula": "=IF(A51=\"\",\"\",E51-F51)",
+          "cached": null
+        },
+        {
+          "cell": "H51",
+          "formula": "=IF(A51=\"\",\"\",G51-SUMIF(Payments!B:B,A51,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I51",
+          "formula": "=IF(A51=\"\",\"\",IF(H51<=0,\"Paid\",IF(H51<G51,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G52",
+          "formula": "=IF(A52=\"\",\"\",E52-F52)",
+          "cached": null
+        },
+        {
+          "cell": "H52",
+          "formula": "=IF(A52=\"\",\"\",G52-SUMIF(Payments!B:B,A52,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I52",
+          "formula": "=IF(A52=\"\",\"\",IF(H52<=0,\"Paid\",IF(H52<G52,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G53",
+          "formula": "=IF(A53=\"\",\"\",E53-F53)",
+          "cached": null
+        },
+        {
+          "cell": "H53",
+          "formula": "=IF(A53=\"\",\"\",G53-SUMIF(Payments!B:B,A53,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I53",
+          "formula": "=IF(A53=\"\",\"\",IF(H53<=0,\"Paid\",IF(H53<G53,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G54",
+          "formula": "=IF(A54=\"\",\"\",E54-F54)",
+          "cached": null
+        },
+        {
+          "cell": "H54",
+          "formula": "=IF(A54=\"\",\"\",G54-SUMIF(Payments!B:B,A54,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I54",
+          "formula": "=IF(A54=\"\",\"\",IF(H54<=0,\"Paid\",IF(H54<G54,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G55",
+          "formula": "=IF(A55=\"\",\"\",E55-F55)",
+          "cached": null
+        },
+        {
+          "cell": "H55",
+          "formula": "=IF(A55=\"\",\"\",G55-SUMIF(Payments!B:B,A55,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I55",
+          "formula": "=IF(A55=\"\",\"\",IF(H55<=0,\"Paid\",IF(H55<G55,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G56",
+          "formula": "=IF(A56=\"\",\"\",E56-F56)",
+          "cached": null
+        },
+        {
+          "cell": "H56",
+          "formula": "=IF(A56=\"\",\"\",G56-SUMIF(Payments!B:B,A56,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I56",
+          "formula": "=IF(A56=\"\",\"\",IF(H56<=0,\"Paid\",IF(H56<G56,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G57",
+          "formula": "=IF(A57=\"\",\"\",E57-F57)",
+          "cached": null
+        },
+        {
+          "cell": "H57",
+          "formula": "=IF(A57=\"\",\"\",G57-SUMIF(Payments!B:B,A57,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I57",
+          "formula": "=IF(A57=\"\",\"\",IF(H57<=0,\"Paid\",IF(H57<G57,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G58",
+          "formula": "=IF(A58=\"\",\"\",E58-F58)",
+          "cached": null
+        },
+        {
+          "cell": "H58",
+          "formula": "=IF(A58=\"\",\"\",G58-SUMIF(Payments!B:B,A58,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I58",
+          "formula": "=IF(A58=\"\",\"\",IF(H58<=0,\"Paid\",IF(H58<G58,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G59",
+          "formula": "=IF(A59=\"\",\"\",E59-F59)",
+          "cached": null
+        },
+        {
+          "cell": "H59",
+          "formula": "=IF(A59=\"\",\"\",G59-SUMIF(Payments!B:B,A59,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I59",
+          "formula": "=IF(A59=\"\",\"\",IF(H59<=0,\"Paid\",IF(H59<G59,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G60",
+          "formula": "=IF(A60=\"\",\"\",E60-F60)",
+          "cached": null
+        },
+        {
+          "cell": "H60",
+          "formula": "=IF(A60=\"\",\"\",G60-SUMIF(Payments!B:B,A60,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I60",
+          "formula": "=IF(A60=\"\",\"\",IF(H60<=0,\"Paid\",IF(H60<G60,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G61",
+          "formula": "=IF(A61=\"\",\"\",E61-F61)",
+          "cached": null
+        },
+        {
+          "cell": "H61",
+          "formula": "=IF(A61=\"\",\"\",G61-SUMIF(Payments!B:B,A61,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I61",
+          "formula": "=IF(A61=\"\",\"\",IF(H61<=0,\"Paid\",IF(H61<G61,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G62",
+          "formula": "=IF(A62=\"\",\"\",E62-F62)",
+          "cached": null
+        },
+        {
+          "cell": "H62",
+          "formula": "=IF(A62=\"\",\"\",G62-SUMIF(Payments!B:B,A62,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I62",
+          "formula": "=IF(A62=\"\",\"\",IF(H62<=0,\"Paid\",IF(H62<G62,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G63",
+          "formula": "=IF(A63=\"\",\"\",E63-F63)",
+          "cached": null
+        },
+        {
+          "cell": "H63",
+          "formula": "=IF(A63=\"\",\"\",G63-SUMIF(Payments!B:B,A63,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I63",
+          "formula": "=IF(A63=\"\",\"\",IF(H63<=0,\"Paid\",IF(H63<G63,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G64",
+          "formula": "=IF(A64=\"\",\"\",E64-F64)",
+          "cached": null
+        },
+        {
+          "cell": "H64",
+          "formula": "=IF(A64=\"\",\"\",G64-SUMIF(Payments!B:B,A64,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I64",
+          "formula": "=IF(A64=\"\",\"\",IF(H64<=0,\"Paid\",IF(H64<G64,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G65",
+          "formula": "=IF(A65=\"\",\"\",E65-F65)",
+          "cached": null
+        },
+        {
+          "cell": "H65",
+          "formula": "=IF(A65=\"\",\"\",G65-SUMIF(Payments!B:B,A65,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I65",
+          "formula": "=IF(A65=\"\",\"\",IF(H65<=0,\"Paid\",IF(H65<G65,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G66",
+          "formula": "=IF(A66=\"\",\"\",E66-F66)",
+          "cached": null
+        },
+        {
+          "cell": "H66",
+          "formula": "=IF(A66=\"\",\"\",G66-SUMIF(Payments!B:B,A66,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I66",
+          "formula": "=IF(A66=\"\",\"\",IF(H66<=0,\"Paid\",IF(H66<G66,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G67",
+          "formula": "=IF(A67=\"\",\"\",E67-F67)",
+          "cached": null
+        },
+        {
+          "cell": "H67",
+          "formula": "=IF(A67=\"\",\"\",G67-SUMIF(Payments!B:B,A67,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I67",
+          "formula": "=IF(A67=\"\",\"\",IF(H67<=0,\"Paid\",IF(H67<G67,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G68",
+          "formula": "=IF(A68=\"\",\"\",E68-F68)",
+          "cached": null
+        },
+        {
+          "cell": "H68",
+          "formula": "=IF(A68=\"\",\"\",G68-SUMIF(Payments!B:B,A68,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I68",
+          "formula": "=IF(A68=\"\",\"\",IF(H68<=0,\"Paid\",IF(H68<G68,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G69",
+          "formula": "=IF(A69=\"\",\"\",E69-F69)",
+          "cached": null
+        },
+        {
+          "cell": "H69",
+          "formula": "=IF(A69=\"\",\"\",G69-SUMIF(Payments!B:B,A69,Payments!D:D))",
+          "cached": null
+        },
+        {
+          "cell": "I69",
+          "formula": "=IF(A69=\"\",\"\",IF(H69<=0,\"Paid\",IF(H69<G69,\"Partial\",\"Unpaid\")))",
+          "cached": null
+        },
+        {
+          "cell": "G70",
+          "formula": "=IF(A70=\"\",\"\",E70-F70)",
+          "cached": null
+        },
+        {
+          "cell": "H70",
+          "formula": "=IF(A70=\"\",\"\",G70-SUMIF(Payments!B:B,A70,Payments!D:D))",
+          "cached": null
+        }
+      ],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Payments": {
+      "state": "visible",
+      "max_row": 1003,
+      "max_col": 8,
+      "headers": [
+        "PAYMENTS",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 18.0,
+        "B": 18.0,
+        "C": 16.0,
+        "D": 18.0,
+        "E": 18.0,
+        "F": 26.0,
+        "G": 20.0,
+        "H": 28.0
+      },
+      "non_empty_data_rows": 2,
+      "sample_rows": [
+        [
+          "Record each payment separately. Invoice No. must match the invoice number in Invoices.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Payment ID",
+          "Invoice No.",
+          "Payment Date",
+          "Amount (\u20b9)",
+          "Method",
+          "Transaction Reference",
+          "Received By",
+          "Notes"
+        ]
+      ],
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Cash,UPI,Card,Bank Transfer,Other\"",
+          "formula2": null,
+          "sqref": "E4:E1003",
+          "prompt": null,
+          "error": null
+        }
+      ],
+      "formulas": [],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Expenses": {
+      "state": "visible",
+      "max_row": 1003,
+      "max_col": 8,
+      "headers": [
+        "EXPENSES",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 18.0,
+        "B": 16.0,
+        "C": 22.0,
+        "D": 18.0,
+        "E": 20.0,
+        "F": 34.0,
+        "G": 20.0
+      },
+      "non_empty_data_rows": 2,
+      "sample_rows": [
+        [
+          "Track gym operating expenses separately from member collections.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Expense ID",
+          "Date",
+          "Category",
+          "Amount (\u20b9)",
+          "Payment Method",
+          "Description",
+          "Recorded By",
+          null
+        ]
+      ],
+      "data_validations": [],
+      "formulas": [],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Reminder Log": {
+      "state": "visible",
+      "max_row": 1003,
+      "max_col": 11,
+      "headers": [
+        "WHATSAPP REMINDER LOG",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 18.0,
+        "B": 16.0,
+        "C": 24.0,
+        "D": 20.0,
+        "E": 16.0,
+        "F": 20.0,
+        "G": 16.0,
+        "H": 16.0,
+        "I": 22.0,
+        "J": 38.0,
+        "K": 20.0
+      },
+      "non_empty_data_rows": 2,
+      "sample_rows": [
+        [
+          "Log reminders sent manually or through approved WhatsApp Business Platform templates. Do not store API secrets here.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Log ID",
+          "Member ID",
+          "Member Name",
+          "Phone",
+          "Expiry Date",
+          "Reminder Type",
+          "Mode",
+          "Status",
+          "Sent At",
+          "Message / Error Notes",
+          "Consent Confirmed?"
+        ]
+      ],
+      "data_validations": [
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Manual,Automatic\"",
+          "formula2": null,
+          "sqref": "G4:G1003",
+          "prompt": null,
+          "error": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Queued,Sent,Delivered,Read,Failed,Skipped\"",
+          "formula2": null,
+          "sqref": "H4:H1003",
+          "prompt": null,
+          "error": null
+        },
+        {
+          "type": "list",
+          "operator": null,
+          "formula1": "\"Yes,No\"",
+          "formula2": null,
+          "sqref": "K4:K1003",
+          "prompt": null,
+          "error": null
+        }
+      ],
+      "formulas": [],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    },
+    "Settings": {
+      "state": "visible",
+      "max_row": 15,
+      "max_col": 8,
+      "headers": [
+        "GYM SETTINGS",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "column_widths": {
+        "A": 32.0,
+        "B": 58.0
+      },
+      "non_empty_data_rows": 14,
+      "sample_rows": [
+        [
+          "Update these values to match the gym's actual operating rules.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Setting",
+          "Value",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Gym Name",
+          "New Warriors Gym & Fitness Zone",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Gym Type",
+          "Unisex",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Address",
+          "Near GH, Main Road, Devathanappatti",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Contact Number",
+          "9876543210",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WhatsApp Country Code",
+          "91",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Reminder Days Before Expiry",
+          "5,2,0",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Reminder Days After Expiry",
+          "3",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Reminder Send Time",
+          "10:00 AM",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Timezone",
+          "Asia/Kolkata",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Currency",
+          "INR (\u20b9)",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WhatsApp Mode",
+          "Manual + Automatic",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Membership status rule",
+          "Active until end date; expired after end date",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "data_validations": [],
+      "formulas": [],
+      "merged_cells": [
+        "A2:H2",
+        "A1:H1"
+      ],
+      "freeze_panes": "A4"
+    }
+  }
+}
